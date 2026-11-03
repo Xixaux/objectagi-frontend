@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Roboto Flex';
+    src: url('RobotoFlex-Regular.woff2') format('woff2'),
+        url('RobotoFlex-Regular.woff') format('woff');
+    font-weight: 100 1000; /* Allows the browser to slide anywhere from thin to ultra-bold */
+    font-style: normal;
+    font-display: swap;
+}
