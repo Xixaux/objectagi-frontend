@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="StyleSheet.css">
+</head>
+<body>
+    <h1>Query History</h1>
+    <button onclick="fetchWeather()">Get Queries</button>
+    <div id="weatherData"></div>
+
+    <h2>Query your eHuman</h2>
+    <input type="text" id="commentInput" placeholder="Your query">
+    <button onclick="submitComment()">Send Query</button>
+    <div id="response"></div>
+
+    <script>
+        // Fetch data from the API
+        async function fetchWeather() {
+            const response = await fetch('/api/weather');
+            const data = await response.json();
+            document.getElementById('weatherData').innerHTML = `
+                        <p>Date: ${data.date}</p>
+                        <p>Temperature: ${data.temperatureC}°C</p>
+                        <p>Summary: ${data.summary}</p>
+                    `;
+        }
+
+        // Submit data to the API
+        async function submitComment() {
+            const comment = document.getElementById('commentInput').value;
+            const response = await fetch('/api/weather', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ userComment: comment })
+            });
+            const result = await response.json();
+            document.getElementById('response').innerText =
+                response.ok ? result.message + ' ' + result.comment : result;
+        }
+    </script>
+</body>
+</html>

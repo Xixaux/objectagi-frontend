@@ -1,6 +1,7 @@
 'use client';
 import { lighten, styled } from '@mui/material/styles';
 import IconButton from '@mui/material/IconButton';
+import Tooltip from '@mui/material/Tooltip';
 import Typography from '@mui/material/Typography';
 import clsx from 'clsx';
 import { formatDistanceToNow } from 'date-fns/formatDistanceToNow';
@@ -11,7 +12,6 @@ import ObjectAGISvgIcon from '@objectagi/core/ObjectAGISvgIcon';
 import Toolbar from '@mui/material/Toolbar';
 import { useParams } from 'next/navigation';
 import Box from '@mui/material/Box';
-import Tooltip from '@mui/material/Tooltip';
 import Error404Page from 'src/app/(public)/404/Error404Page';
 import ChatMoreMenu from './ChatMoreMenu';
 import ContentCopyIcon from '@mui/icons-material/ContentCopy';
@@ -26,7 +26,6 @@ import {
   useGetMessengerUserProfileQuery,
   useSendMessengerMessageMutation,
   useGetMessengerChatsQuery,
-  useGetThoughtStreamQuery,
   useGetCognitiveSummaryQuery,
 } from '../MessengerApi';
 import UserAvatar from '../components/UserAvatar';
@@ -73,27 +72,29 @@ const ProcessOutput = styled('div')(({ theme }) => ({
   border: '1px solid',
   borderColor: theme.palette.divider,
   borderRadius: '0 0 4px 4px',
-  backgroundColor: '#000000',
-  color: '#ffffff',
-  fontFamily: '"Consolas", "Courier New", monospace',
-  fontSize: '12px',
+  backgroundColor: theme.palette.background.paper,
+  color: theme.palette.text.primary,
+  fontSize: '13px',
   lineHeight: '1.5',
-  '&::-webkit-scrollbar': { width: '8px' },
-  '&::-webkit-scrollbar-track': { background: '#2e2e2e' },
-  '&::-webkit-scrollbar-thumb': { background: '#4a4a4a', borderRadius: '4px' },
-  '&::-webkit-scrollbar-thumb:hover': { background: '#6a6a6a' },
-  scrollbarWidth: 'thin',
-  scrollbarColor: '#4a4a4a #2e2e2e',
 }));
 
 const StyledMessageRow = styled('div')(({ theme }) => ({
+  display: 'flex',
+  width: '100%',
   opacity: 0,
   animation: `${fadeIn} 380ms ease-out forwards`,
   animationDelay: '80ms',
 
+  '& .bubble': {
+    width: 'fit-content',
+    minWidth: '48px',
+    maxWidth: '75%',
+  },
+
   '&.contact': {
-    alignSelf: 'flex-start',
+    alignItems: 'flex-start',
     '& .bubble': {
+      marginRight: 'auto',
       backgroundColor: '#f0f2f5',
       color: '#2b2929',
       boxShadow: '0 4px 14px rgba(0, 0, 0, 0.14)',
@@ -106,7 +107,7 @@ const StyledMessageRow = styled('div')(({ theme }) => ({
     '&.last-of-group .bubble': { borderBottomLeftRadius: 12 },
   },
   '&.me': {
-    alignSelf: 'flex-end',
+    alignItems: 'flex-end',
     paddingLeft: 36,
     '& .bubble': {
       marginLeft: 'auto',
@@ -147,13 +148,10 @@ function Chat(props: ChatProps) {
   const { setMainSidebarOpen, setContactSidebarOpen } = useContext(MessengerAppContext);
 
   const chatRef = useRef<HTMLDivElement>(null);
-  const thoughtRef = useRef<HTMLPreElement>(null);
   const reasoningRef = useRef<HTMLPreElement>(null);
 
   const [message, setMessage] = useState('');
-  const [thoughtCopied, setThoughtCopied] = useState(false);
   const [reasoningCopied, setReasoningCopied] = useState(false);
-  const [thoughtExpanded, setThoughtExpanded] = useState(false);
   const [reasoningExpanded, setCognitiveSummaryExpanded] = useState(false);
 
   const [sendErrorDetails, setSendErrorDetails] = useState<any>(null);
@@ -163,7 +161,6 @@ function Chat(props: ChatProps) {
   const routeParams = useParams<{ chatId: string }>();
   const { chatId } = routeParams;
 
-  const { data: thoughtData } = useGetThoughtStreamQuery(undefined, { pollingInterval: 0 });
   const { data: cogData } = useGetCognitiveSummaryQuery(undefined, { pollingInterval: 0 });
 
   const { data: chatList, isLoading: isLoadingChats } = useGetMessengerChatsQuery();
@@ -232,16 +229,6 @@ function Chat(props: ChatProps) {
       });
   }
 
-  const copyThoughtStream = () => {
-    const text = thoughtRef.current?.innerText || '';
-    if (text) {
-      navigator.clipboard.writeText(text).then(() => {
-        setThoughtCopied(true);
-        setTimeout(() => setThoughtCopied(false), 1500);
-      });
-    }
-  };
-
   const copyCognitiveSummary = () => {
     const text = reasoningRef.current?.innerText || '';
     if (text) {
@@ -252,7 +239,7 @@ function Chat(props: ChatProps) {
     }
   };
 
-if (isLoadingUser || isLoadingChats || isLoadingMessages || isLoadingContact) {
+  if (isLoadingUser || isLoadingChats || isLoadingMessages || isLoadingContact) {
     return (
       <MainContainer>
         <ChatArea>
@@ -280,11 +267,18 @@ if (isLoadingUser || isLoadingChats || isLoadingMessages || isLoadingContact) {
         <Box className="w-full border-b-1" sx={(theme) => ({ backgroundColor: lighten(theme.palette.background.default, 0.02) })}>
           <Toolbar className="flex items-center justify-between px-4 w-full">
             <div className="flex items-center">
-            <Tooltip title="Add more eHumans to the conversation">
-                <IconButton aria-label="Add more eHumans" className="border border-divider">
-                    <ObjectAGISvgIcon>heroicons-outline:user-plus</ObjectAGISvgIcon>
-                </IconButton>
-            </Tooltip>
+              <Tooltip title="Add eHuman to Conversation">
+                <span>
+                  <IconButton
+                    size="small"
+                    disabled
+                    aria-label="Add eHuman to Conversation"
+                    sx={{ mr: 0.5 }}
+                  >
+                    <ObjectAGISvgIcon size={20}>heroicons-outline:user-plus</ObjectAGISvgIcon>
+                  </IconButton>
+                </span>
+              </Tooltip>
               <div className="flex items-center cursor-pointer" onClick={() => setContactSidebarOpen(contactId)} role="button" tabIndex={0}>
                 <UserAvatar className="relative mx-2" user={selectedContact} />
                 <Typography color="inherit" className="text-lg font-semibold px-1">
@@ -339,14 +333,14 @@ if (isLoadingUser || isLoadingChats || isLoadingMessages || isLoadingContact) {
                       <StyledMessageRow
                         key={i}
                         className={clsx(
-                          'flex flex-col grow-0 shrink-0 items-start justify-end relative px-4 pb-1',
+                          'flex flex-col grow-0 shrink-0 justify-end relative px-4 pb-1',
                           isMe ? 'me' : 'contact',
                           { 'first-of-group': isFirstMessageOfGroup(item, i) },
                           { 'last-of-group': isLastMessageOfGroup(item, i) }
                         )}
                       >
-                        <div className="bubble flex items-center px-4 py-2.5 max-w-[75%] min-w-[60px] rounded-2xl">
-                          <Typography sx={{ fontSize: '0.90rem', whiteSpace: 'pre-line', wordWrap: 'break-word', lineHeight: 1.4, width: '100%', fontWeight: 500 }}>
+                        <div className="bubble flex items-center px-4 py-2.5 rounded-2xl">
+                          <Typography sx={{ fontSize: '1.02rem', whiteSpace: 'pre-line', wordWrap: 'break-word', lineHeight: 1.45, fontWeight: 500 }}>
                             {item.value}
                           </Typography>
                         </div>
@@ -394,9 +388,9 @@ if (isLoadingUser || isLoadingChats || isLoadingMessages || isLoadingContact) {
                       borderColor: 'divider',
                       px: 3,
                       py: 1.5,
-                      boxShadow: '0 2px 8px rgba(0,0,0,0.04)',
+                      boxShadow: '0 3px 8px rgba(0,0,0,0.04)',
                       '& .MuiInputBase-input': {
-                        fontSize: '1.05rem',
+                        fontSize: '1.10rem',
                       }
                     }}
                   />
@@ -419,39 +413,31 @@ if (isLoadingUser || isLoadingChats || isLoadingMessages || isLoadingContact) {
 
       <Box sx={{ width: '100%' }}>
         <Box>
-          <Box sx={{ display: 'flex', justifyContent: 'center', py: 1, backgroundColor: '#1e1e1e', borderTop: '1px solid #444', borderBottom: thoughtExpanded ? 'none' : '1px solid #444', borderRadius: thoughtExpanded ? '4px 4px 0 0' : '4px', cursor: 'pointer' }}
-            onClick={() => setThoughtExpanded(!thoughtExpanded)}>
-            <Typography variant="caption" sx={{ color: '#aaa', display: 'flex', alignItems: 'center', gap: 1, fontFamily: '"Consolas", monospace' }}>
-              {thoughtExpanded ? <ExpandLessIcon fontSize="small" /> : <ExpandMoreIcon fontSize="small" />}
-              Thought Stream {thoughtExpanded ? '(click to collapse)' : '(click to expand)'}
-            </Typography>
-          </Box>
-          <Collapse in={thoughtExpanded} timeout={400} unmountOnExit>
-            <ProcessOutput sx={{ height: 'auto', maxHeight: '80vh', minHeight: '300px', borderTop: 'none', mt: 0 }}>
-              <IconButton size="small" onClick={copyThoughtStream} sx={{ position: 'absolute', top: 8, right: 8, color: '#888' }}>
-                {thoughtCopied ? <CheckIcon fontSize="small" /> : <ContentCopyIcon fontSize="small" />}
-              </IconButton>
-              <pre ref={thoughtRef} style={{ margin: 0, whiteSpace: 'pre-wrap', padding: '32px 16px 16px', fontSize: '13px' }}>
-                {thoughtData?.stream || "Awaiting thought stream..."}
-              </pre>
-            </ProcessOutput>
-          </Collapse>
-        </Box>
-
-        <Box>
-          <Box sx={{ display: 'flex', justifyContent: 'center', py: 1, backgroundColor: '#1e1e1e', borderTop: '1px solid #444', borderBottom: reasoningExpanded ? 'none' : '1px solid #444', borderRadius: reasoningExpanded ? '4px 4px 0 0' : '4px', cursor: 'pointer' }}
-            onClick={() => setCognitiveSummaryExpanded(!reasoningExpanded)}>
-            <Typography variant="caption" sx={{ color: '#aaa', display: 'flex', alignItems: 'center', gap: 1, fontFamily: '"Consolas", monospace' }}>
+          <Box
+            sx={(theme) => ({
+              display: 'flex',
+              justifyContent: 'center',
+              py: 1,
+              backgroundColor: lighten(theme.palette.background.default, 0.02),
+              border: '1px solid',
+              borderColor: theme.palette.divider,
+              borderBottom: reasoningExpanded ? 'none' : `1px solid ${theme.palette.divider}`,
+              borderRadius: reasoningExpanded ? '4px 4px 0 0' : '4px',
+              cursor: 'pointer',
+            })}
+            onClick={() => setCognitiveSummaryExpanded(!reasoningExpanded)}
+          >
+            <Typography variant="caption" sx={{ color: 'text.secondary', display: 'flex', alignItems: 'center', gap: 1 }}>
               {reasoningExpanded ? <ExpandLessIcon fontSize="small" /> : <ExpandMoreIcon fontSize="small" />}
               Cognitive Summary {reasoningExpanded ? '(click to collapse)' : '(click to expand)'}
             </Typography>
           </Box>
           <Collapse in={reasoningExpanded} timeout={400} unmountOnExit>
             <ProcessOutput sx={{ height: 'auto', maxHeight: '80vh', minHeight: '300px', borderTop: 'none', mt: 0 }}>
-              <IconButton size="small" onClick={copyCognitiveSummary} sx={{ position: 'absolute', top: 8, right: 8, color: '#888' }}>
+              <IconButton size="small" onClick={copyCognitiveSummary} sx={{ position: 'absolute', top: 8, right: 8, color: 'text.secondary' }}>
                 {reasoningCopied ? <CheckIcon fontSize="small" /> : <ContentCopyIcon fontSize="small" />}
               </IconButton>
-              <pre ref={reasoningRef} style={{ margin: 0, whiteSpace: 'pre-wrap', padding: '32px 16px 16px', fontSize: '13px' }}>
+              <pre ref={reasoningRef} style={{ margin: 0, whiteSpace: 'pre-wrap', padding: '32px 16px 16px', fontSize: '13px', fontFamily: 'inherit' }}>
                 {cogData?.summary || "No cognitive summary available."}
               </pre>
             </ProcessOutput>

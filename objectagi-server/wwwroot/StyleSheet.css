@@ -1,0 +1,23 @@
+﻿/* Styling for the entire page */
+body {
+    font-family: Arial, sans-serif; /* Font type */
+    font-size: 14px; /* Base font size */
+    line-height: 1.5; /* Spacing between lines */
+    color: #333; /* Text color */
+}
+
+/* Styling for headings */
+h1 {
+    font-family: "Georgia", serif; /* Different font for headings */
+    font-size: 24px; /* Larger size */
+    font-weight: bold; /* Boldness */
+    color: #2c3e50; /* Darker shade */
+}
+
+/* Styling for paragraphs */
+p {
+    font-family: "Helvetica", sans-serif; /* Another font option */
+    font-size: 14px; /* Slightly larger text */
+    font-style: italic; /* Italicized text */
+    color: #555; /* Medium gray */
+}

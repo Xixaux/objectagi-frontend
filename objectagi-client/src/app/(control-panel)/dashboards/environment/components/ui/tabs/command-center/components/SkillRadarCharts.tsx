@@ -1,143 +1,266 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
-import {
-  Card,
-  CardContent,
-  Typography,
-  Box,
-  Grid as MuiGrid,
-  CircularProgress,
-  Alert,
-} from '@mui/material';
-import {
-  LineChart,
-  Line,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  Legend,
-  ResponsiveContainer,
-} from 'recharts';
+import { useEffect, useState } from 'react';
+import Typography from '@mui/material/Typography';
+import Box from '@mui/material/Box';
+import Paper from '@mui/material/Paper';
+import List from '@mui/material/List';
+import ListItem from '@mui/material/ListItem';
+import ListItemText from '@mui/material/ListItemText';
+import CircularProgress from '@mui/material/CircularProgress';
+import { useSession } from 'next-auth/react';
+
+type WidgetRecord = {
+  id: number;
+  widgetName: string;
+  title: string;
+  dataName: string;
+  dataCount: number;
+  extraName: string;
+  extraCount: number;
+  detailText?: string;
+};
+
+type DailySeriesRecord = {
+  seriesDataId: number;
+  timeRangeKey: string;
+  dayLabel: string;
+  seriesName: string;
+  issueCount: number;
+  recordDate?: string;
+};
 
 export default function GithubAnalyticsDashboard() {
-  const [data, setData] = useState<any>(null);
+  const { data: session } = useSession();
+  
+  const [issuesWidgets, setIssuesWidgets] = useState<WidgetRecord[]>([]);
+  const [overdueWidgets, setOverdueWidgets] = useState<WidgetRecord[]>([]);
+  const [dailySeriesWidgets, setDailySeriesWidgets] = useState<DailySeriesRecord[]>([]);
+  
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    fetch('/api/live/analytics-dashboard/widgets')
-      .then(res => res.ok ? res.json() : Promise.reject(`HTTP ${res.status}`))
-      .then(json => {
-        console.log("✅ DASHBOARD DATA LOADED:", json);
-        setData(json);
+    const fetchDashboardData = async () => {
+      try {
+        setLoading(true);
+        setError(null);
+
+        const token = session?.accessToken;
+        const backendUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5275';
+        
+        const headers: HeadersInit = {
+          'Content-Type': 'application/json',
+        };
+
+        if (token) {
+          headers['Authorization'] = `Bearer ${token}`;
+        }
+
+        // Fetch all three endpoints concurrently maintaining parity
+        const [issuesRes, overdueRes, dailySeriesRes] = await Promise.all([
+          fetch(`${backendUrl}/api/IssuesWidgetData`, { method: 'GET', headers }),
+          fetch(`${backendUrl}/api/OverdueWidgetData`, { method: 'GET', headers }),
+          fetch(`${backendUrl}/api/GitHubIssueDailySeries`, { method: 'GET', headers }),
+        ]);
+
+        if (!issuesRes.ok) {
+          const errText = await issuesRes.text();
+          throw new Error(`Issues API Error ${issuesRes.status}: ${errText || issuesRes.statusText}`);
+        }
+
+        if (!overdueRes.ok) {
+          const errText = await overdueRes.text();
+          throw new Error(`Overdue API Error ${overdueRes.status}: ${errText || overdueRes.statusText}`);
+        }
+
+        if (!dailySeriesRes.ok) {
+          const errText = await dailySeriesRes.text();
+          throw new Error(`Daily Series API Error ${dailySeriesRes.status}: ${errText || dailySeriesRes.statusText}`);
+        }
+
+        const issuesData: WidgetRecord[] = await issuesRes.json();
+        const overdueData: WidgetRecord[] = await overdueRes.json();
+        const dailySeriesData: DailySeriesRecord[] = await dailySeriesRes.json();
+
+        setIssuesWidgets(Array.isArray(issuesData) ? issuesData : []);
+        setOverdueWidgets(Array.isArray(overdueData) ? overdueData : []);
+        setDailySeriesWidgets(Array.isArray(dailySeriesData) ? dailySeriesData : []);
+      } catch (err: any) {
+        console.error('Failed to fetch dashboard data:', err);
+        setError(err.message || 'Failed to load data.');
+      } finally {
         setLoading(false);
-      })
-      .catch(err => {
-        console.error("❌ Fetch error:", err);
-        setError(err.toString());
-        setLoading(false);
-      });
-  }, []);
+      }
+    };
 
-  if (loading) return <Box sx={{ p: 6, textAlign: 'center' }}><CircularProgress /></Box>;
-  if (error) return <Alert severity="error" sx={{ m: 4 }}>Error: {error}</Alert>;
-
-  // Big line chart logic (GitHub Issues)
-  const github = data?.githubIssues || {};
-  const seriesDict = github.series || {};
-  const labelsDict = github.labels || {};
-  const currentKey = Object.keys(seriesDict)[0] || 'day';
-  const seriesArray = seriesDict[currentKey] || [];
-  const labels = labelsDict[currentKey] || [];
-
-  const chartData = labels.map((label: string, index: number) => {
-    const point: any = { name: label };
-    seriesArray.forEach((s: any, i: number) => {
-      const name = s?.name || `Series ${i}`;
-      point[name] = s?.data?.[index] ?? 0;
-    });
-    return point;
-  });
-
-  // Test Widget 1: Issues
-  const issuesWidget = data?.issues || { title: 'Issues', data: { count: 0, name: 'N/A' } };
-  
-  // Test Widget 2: Overdue
-  const overdueWidget = data?.overdue || { title: 'Overdue', data: { count: 0, name: 'N/A' } };
+    if (session !== undefined) {
+      fetchDashboardData();
+    }
+  }, [session]);
 
   return (
-    <Box sx={{ p: 4, bgcolor: '#f8fafc' }}>
-      <Typography variant="h5" sx={{ mb: 4, fontWeight: 500 }}>
-        Analytics Test Dashboard
-      </Typography>
+    <Box sx={{ p: 4, maxWidth: 800, mx: 'auto', display: 'flex', flexDirection: 'column', gap: 4 }}>
+      
+      {/* SECTION 1: Issues Widgets */}
+      <Paper elevation={2} sx={{ p: 3, borderRadius: 2 }}>
+        <Typography variant="h5" sx={{ mb: 1, fontWeight: 'bold' }}>
+          Issues Analytics Records
+        </Typography>
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
+          Displaying records fetched exclusively for the currently authenticated user session.
+        </Typography>
 
-      {/* Test Widgets Grid */}
-      <MuiGrid container spacing={3} sx={{ mb: 6 }}>
-        {/* Issues Widget */}
-        <MuiGrid item xs={12} sm={6}>
-          <Card elevation={0} sx={{ borderRadius: '16px', border: '1px solid #e2e8f0', bgcolor: '#fff' }}>
-            <CardContent>
-              <Typography variant="subtitle2" color="text.secondary" gutterBottom>
-                {issuesWidget.title}
-              </Typography>
-              <Typography variant="h3" sx={{ fontWeight: 800, color: '#4f46e5' }}>
-                {issuesWidget.data?.count ?? 0}
-              </Typography>
-              <Typography variant="body2" color="text.secondary">
-                {issuesWidget.data?.name}
-              </Typography>
-            </CardContent>
-          </Card>
-        </MuiGrid>
-
-        {/* Overdue Widget */}
-        <MuiGrid item xs={12} sm={6}>
-          <Card elevation={0} sx={{ borderRadius: '16px', border: '1px solid #e2e8f0', bgcolor: '#fff' }}>
-            <CardContent>
-              <Typography variant="subtitle2" color="text.secondary" gutterBottom>
-                {overdueWidget.title}
-              </Typography>
-              <Typography variant="h3" sx={{ fontWeight: 800, color: '#ef4444' }}>
-                {overdueWidget.data?.count ?? 0}
-              </Typography>
-              <Typography variant="body2" color="text.secondary">
-                {overdueWidget.data?.name}
-              </Typography>
-            </CardContent>
-          </Card>
-        </MuiGrid>
-      </MuiGrid>
-
-      {/* Big Line Chart */}
-      <Card elevation={0} sx={{ borderRadius: '16px', border: '1px solid #e2e8f0', p: 3 }}>
-        <CardContent>
-          <Typography variant="h6" sx={{ mb: 3, fontWeight: 500 }}>
-            Daily Issues Trend
-          </Typography>
-          <Box sx={{ height: 420 }}>
-            <ResponsiveContainer width="100%" height="100%">
-              <LineChart data={chartData}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" />
-                <XAxis dataKey="name" />
-                <YAxis />
-                <Tooltip />
-                <Legend />
-                {seriesArray.map((s: any, i: number) => (
-                  <Line
-                    key={i}
-                    type="monotone"
-                    dataKey={s?.name || `Series ${i}`}
-                    stroke={['#4f46e5', '#10b981', '#f59e0b', '#8b5cf6'][i % 4]}
-                    strokeWidth={3}
-                  />
-                ))}
-              </LineChart>
-            </ResponsiveContainer>
+        {loading ? (
+          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, py: 4 }}>
+            <CircularProgress size={24} />
+            <Typography variant="body2">Fetching issues records...</Typography>
           </Box>
-        </CardContent>
-      </Card>
+        ) : error ? (
+          <Box sx={{ p: 2, bgcolor: 'error.light', borderRadius: 1 }}>
+            <Typography variant="body2" color="error.contrastText">
+              {error}
+            </Typography>
+          </Box>
+        ) : issuesWidgets.length === 0 ? (
+          <Typography variant="body2" sx={{ fontStyle: 'italic', color: 'text.secondary', py: 2 }}>
+            No records found for this user account.
+          </Typography>
+        ) : (
+          <List sx={{ border: '1px solid #e0e0e0', borderRadius: 1, p: 0 }}>
+            {issuesWidgets.map((item) => (
+              <ListItem 
+                key={item.id} 
+                divider 
+                sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', py: 2 }}
+              >
+                <ListItemText
+                  primary={item.title || item.widgetName}
+                  secondary={
+                    <>
+                      <Typography component="span" variant="body2" color="text.primary" display="block">
+                        <strong>{item.dataName}:</strong> {item.dataCount} &nbsp;|&nbsp; <strong>{item.extraName}:</strong> {item.extraCount}
+                      </Typography>
+                      {item.detailText && (
+                        <Typography component="span" variant="caption" color="text.secondary" display="block" sx={{ mt: 0.5 }}>
+                          {item.detailText}
+                        </Typography>
+                      )}
+                    </>
+                  }
+                />
+              </ListItem>
+            ))}
+          </List>
+        )}
+      </Paper>
+
+      {/* SECTION 2: Overdue Widgets */}
+      <Paper elevation={2} sx={{ p: 3, borderRadius: 2 }}>
+        <Typography variant="h5" sx={{ mb: 1, fontWeight: 'bold' }}>
+          Overdue Analytics Records
+        </Typography>
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
+          Displaying overdue metrics fetched exclusively for the currently authenticated user session.
+        </Typography>
+
+        {loading ? (
+          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, py: 4 }}>
+            <CircularProgress size={24} />
+            <Typography variant="body2">Fetching overdue records...</Typography>
+          </Box>
+        ) : error ? (
+          <Box sx={{ p: 2, bgcolor: 'error.light', borderRadius: 1 }}>
+            <Typography variant="body2" color="error.contrastText">
+              {error}
+            </Typography>
+          </Box>
+        ) : overdueWidgets.length === 0 ? (
+          <Typography variant="body2" sx={{ fontStyle: 'italic', color: 'text.secondary', py: 2 }}>
+            No records found for this user account.
+          </Typography>
+        ) : (
+          <List sx={{ border: '1px solid #e0e0e0', borderRadius: 1, p: 0 }}>
+            {overdueWidgets.map((item) => (
+              <ListItem 
+                key={item.id} 
+                divider 
+                sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', py: 2 }}
+              >
+                <ListItemText
+                  primary={item.title || item.widgetName}
+                  secondary={
+                    <>
+                      <Typography component="span" variant="body2" color="text.primary" display="block">
+                        <strong>{item.dataName}:</strong> {item.dataCount} &nbsp;|&nbsp; <strong>{item.extraName}:</strong> {item.extraCount}
+                      </Typography>
+                      {item.detailText && (
+                        <Typography component="span" variant="caption" color="text.secondary" display="block" sx={{ mt: 0.5 }}>
+                          {item.detailText}
+                        </Typography>
+                      )}
+                    </>
+                  }
+                />
+              </ListItem>
+            ))}
+          </List>
+        )}
+      </Paper>
+
+      {/* SECTION 3: GitHub Issue Daily Series Widgets */}
+      <Paper elevation={2} sx={{ p: 3, borderRadius: 2 }}>
+        <Typography variant="h5" sx={{ mb: 1, fontWeight: 'bold' }}>
+          GitHub Issue Daily Series Records
+        </Typography>
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
+          Displaying daily time-series metrics fetched exclusively for the currently authenticated user session.
+        </Typography>
+
+        {loading ? (
+          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, py: 4 }}>
+            <CircularProgress size={24} />
+            <Typography variant="body2">Fetching daily series records...</Typography>
+          </Box>
+        ) : error ? (
+          <Box sx={{ p: 2, bgcolor: 'error.light', borderRadius: 1 }}>
+            <Typography variant="body2" color="error.contrastText">
+              {error}
+            </Typography>
+          </Box>
+        ) : dailySeriesWidgets.length === 0 ? (
+          <Typography variant="body2" sx={{ fontStyle: 'italic', color: 'text.secondary', py: 2 }}>
+            No records found for this user account.
+          </Typography>
+        ) : (
+          <List sx={{ border: '1px solid #e0e0e0', borderRadius: 1, p: 0 }}>
+            {dailySeriesWidgets.map((item) => (
+              <ListItem 
+                key={item.seriesDataId} 
+                divider 
+                sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', py: 2 }}
+              >
+                <ListItemText
+                  primary={`${item.seriesName} (${item.dayLabel})`}
+                  secondary={
+                    <>
+                      <Typography component="span" variant="body2" color="text.primary" display="block">
+                        <strong>Issue Count:</strong> {item.issueCount} &nbsp;|&nbsp; <strong>Range:</strong> {item.timeRangeKey}
+                      </Typography>
+                      {item.recordDate && (
+                        <Typography component="span" variant="caption" color="text.secondary" display="block" sx={{ mt: 0.5 }}>
+                          Date: {item.recordDate}
+                        </Typography>
+                      )}
+                    </>
+                  }
+                />
+              </ListItem>
+            ))}
+          </List>
+        )}
+      </Paper>
+
     </Box>
   );
 }

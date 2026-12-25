@@ -112,7 +112,7 @@ function ThemesPanel(props: ThemesPanelProps) {
 					className="mb-8"
 					variant="h6"
 				>
-					Theme Options
+					Theme
 				</Typography>
 
 				<ObjectAGIThemeSelector

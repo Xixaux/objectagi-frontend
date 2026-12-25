@@ -6,33 +6,17 @@ import Typography from '@mui/material/Typography';
 import List from '@mui/material/List';
 import Divider from '@mui/material/Divider';
 import ObjectAGILoading from '@objectagi/core/ObjectAGILoading';
-import { useState, useEffect } from 'react';
-import { useAppSelector } from 'src/store/hooks';
+import ObjectAGIUtils from '@objectagi/utils';
+import { useGetMessengerContactsQuery } from '../../messenger/MessengerApi';
 import ContactListItem from './ContactListItem';
-import { Contact, selectGroupedFilteredContacts, fetchContactsList } from '../ContactsApi';
+import { Contact } from '../ContactsApi';
 
-function ContactsList() {
-  const [contacts, setContacts] = useState<Contact[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
-  const groupedFilteredContacts = useAppSelector(selectGroupedFilteredContacts(contacts));
+type ContactsListProps = {
+  searchText: string;
+};
 
-  useEffect(() => {
-    console.log('Loading contacts');
-    async function loadContacts() {
-      try {
-        const data = await fetchContactsList();
-        console.log('Setting contacts:', data);
-        setContacts(data);
-        setIsLoading(false);
-      } catch (err: any) {
-        setError('Failed to load contacts: ' + err.message);
-        setIsLoading(false);
-        console.error('Load contacts error:', err.message);
-      }
-    }
-    loadContacts();
-  }, []);
+function ContactsList({ searchText }: ContactsListProps) {
+  const { data: contacts = [], isLoading, error } = useGetMessengerContactsQuery();
 
   if (isLoading) {
     return <ObjectAGILoading />;
@@ -42,36 +26,51 @@ function ContactsList() {
     return (
       <div className="flex flex-1 items-center justify-center h-full">
         <Typography color="error" variant="h5">
-          {error}
+          Failed to load contacts.
         </Typography>
       </div>
     );
   }
 
-  if (contacts.length === 0) {
+  // Filter contacts based on search input
+  const filteredContacts = searchText.length === 0
+    ? contacts
+    : ObjectAGIUtils.filterArrayByString([...contacts], searchText);
+
+  if (!filteredContacts || filteredContacts.length === 0) {
     return (
       <div className="flex flex-1 items-center justify-center h-full">
         <Typography color="text.secondary" variant="h5">
-          There are no contacts!
+          No eHumans found!
         </Typography>
       </div>
     );
   }
+
+  // Group filtered contacts alphabetically
+  const groupedContacts = filteredContacts.reduce((acc: Record<string, Contact[]>, contact: Contact) => {
+    const firstLetter = (contact.name || 'E').charAt(0).toUpperCase();
+    if (!acc[firstLetter]) {
+      acc[firstLetter] = [];
+    }
+    acc[firstLetter].push(contact);
+    return acc;
+  }, {});
 
   return (
     <motion.div
       initial={{ y: 20, opacity: 0 }}
       animate={{ y: 0, opacity: 1, transition: { delay: 0.2 } }}
-      className="flex flex-col flex-auto w-full max-h-full border-x-1"
+      className="flex flex-col flex-auto w-full max-h-full border-x-1 overflow-y-auto"
     >
-      {Object.entries(groupedFilteredContacts).map(([key, group]: [string, { group: string; children?: Contact[] }]) => (
-        <div key={key} className="relative">
+      {Object.entries(groupedContacts).map(([letter, groupContacts]) => (
+        <div key={letter} className="relative">
           <Typography color="text.secondary" className="px-8 py-1 text-base font-medium">
-            {key}
+            {letter}
           </Typography>
           <Divider />
           <List className="w-full m-0 p-0">
-            {group?.children?.map((item: Contact) => (
+            {groupContacts.map((item: Contact) => (
               <ContactListItem key={item.id} contact={item} />
             ))}
           </List>

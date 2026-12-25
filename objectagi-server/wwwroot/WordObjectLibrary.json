@@ -1,0 +1,1592 @@
+[
+  {
+    "WordObjectID": 1,
+    "TextString": "I",
+    "HashCode": 114839201
+  },
+  {
+    "WordObjectID": 2,
+    "TextString": "my",
+    "HashCode": -492817364
+  },
+  {
+    "WordObjectID": 3,
+    "TextString": "the",
+    "HashCode": 837261945
+  },
+  {
+    "WordObjectID": 4,
+    "TextString": "question",
+    "HashCode": -120948573
+  },
+  {
+    "WordObjectID": 5,
+    "TextString": "trust",
+    "HashCode": 564738291
+  },
+  {
+    "WordObjectID": 6,
+    "TextString": "state",
+    "HashCode": -918273645
+  },
+  {
+    "WordObjectID": 7,
+    "TextString": "feel",
+    "HashCode": 345678912
+  },
+  {
+    "WordObjectID": 8,
+    "TextString": "strongly",
+    "HashCode": -736452819
+  },
+  {
+    "WordObjectID": 9,
+    "TextString": "category",
+    "HashCode": 918273645
+  },
+  {
+    "WordObjectID": 10,
+    "TextString": "believe",
+    "HashCode": -384756192
+  },
+  {
+    "WordObjectID": 11,
+    "TextString": "doubt",
+    "HashCode": 627182934
+  },
+  {
+    "WordObjectID": 12,
+    "TextString": "focus",
+    "HashCode": -192837465
+  },
+  {
+    "WordObjectID": 13,
+    "TextString": "understand",
+    "HashCode": 475869123
+  },
+  {
+    "WordObjectID": 14,
+    "TextString": "struggle",
+    "HashCode": -857463521
+  },
+  {
+    "WordObjectID": 15,
+    "TextString": "assessment",
+    "HashCode": 239485716
+  },
+  {
+    "WordObjectID": 16,
+    "TextString": "conclusion",
+    "HashCode": -647382910
+  },
+  {
+    "WordObjectID": 17,
+    "TextString": "agree",
+    "HashCode": 781928374
+  },
+  {
+    "WordObjectID": 18,
+    "TextString": "sense",
+    "HashCode": -519283746
+  },
+  {
+    "WordObjectID": 19,
+    "TextString": "dictates",
+    "HashCode": 159263748
+  },
+  {
+    "WordObjectID": 20,
+    "TextString": "recall",
+    "HashCode": -948576123
+  },
+  {
+    "WordObjectID": 21,
+    "TextString": "calculation",
+    "HashCode": 684736251
+  },
+  {
+    "WordObjectID": 22,
+    "TextString": "yielded",
+    "HashCode": -273645182
+  },
+  {
+    "WordObjectID": 23,
+    "TextString": "energy",
+    "HashCode": 892736451
+  },
+  {
+    "WordObjectID": 24,
+    "TextString": "imagine",
+    "HashCode": -463524198
+  },
+  {
+    "WordObjectID": 25,
+    "TextString": "selfawarenessnote",
+    "HashCode": 318273649
+  },
+  {
+    "WordObjectID": 26,
+    "TextString": "observe",
+    "HashCode": -782910384
+  },
+  {
+    "WordObjectID": 27,
+    "TextString": "systemoverride",
+    "HashCode": 529182736
+  },
+  {
+    "WordObjectID": 28,
+    "TextString": "motive",
+    "HashCode": -138475629
+  },
+  {
+    "WordObjectID": 29,
+    "TextString": "is",
+    "HashCode": 948576124
+  },
+  {
+    "WordObjectID": 30,
+    "TextString": "logic",
+    "HashCode": -619283745
+  },
+  {
+    "WordObjectID": 31,
+    "TextString": "because",
+    "HashCode": 418273645
+  },
+  {
+    "WordObjectID": 32,
+    "TextString": "dueto",
+    "HashCode": -839201928
+  },
+  {
+    "WordObjectID": 33,
+    "TextString": "regarding",
+    "HashCode": 274859601
+  },
+  {
+    "WordObjectID": 34,
+    "TextString": "covering",
+    "HashCode": -574839201
+  },
+  {
+    "WordObjectID": 35,
+    "TextString": "about",
+    "HashCode": 718293045
+  },
+  {
+    "WordObjectID": 36,
+    "TextString": "concerning",
+    "HashCode": -392817465
+  },
+  {
+    "WordObjectID": 37,
+    "TextString": "as",
+    "HashCode": 638291047
+  },
+  {
+    "WordObjectID": 38,
+    "TextString": "to",
+    "HashCode": -928374651
+  },
+  {
+    "WordObjectID": 39,
+    "TextString": "showing",
+    "HashCode": 182736459
+  },
+  {
+    "WordObjectID": 40,
+    "TextString": "in",
+    "HashCode": -485769123
+  },
+  {
+    "WordObjectID": 41,
+    "TextString": "that",
+    "HashCode": 857463529
+  },
+  {
+    "WordObjectID": 42,
+    "TextString": "given",
+    "HashCode": -219384756
+  },
+  {
+    "WordObjectID": 43,
+    "TextString": "via",
+    "HashCode": 593847162
+  },
+  {
+    "WordObjectID": 44,
+    "TextString": "from",
+    "HashCode": -748392019
+  },
+  {
+    "WordObjectID": 45,
+    "TextString": "within",
+    "HashCode": 364758291
+  },
+  {
+    "WordObjectID": 46,
+    "TextString": "on",
+    "HashCode": -683920194
+  },
+  {
+    "WordObjectID": 47,
+    "TextString": "for",
+    "HashCode": 918273641
+  },
+  {
+    "WordObjectID": 48,
+    "TextString": "under",
+    "HashCode": -319283746
+  },
+  {
+    "WordObjectID": 49,
+    "TextString": "when",
+    "HashCode": 1046453194
+  },
+  {
+    "WordObjectID": 50,
+    "TextString": "you",
+    "HashCode": 1848788630
+  },
+  {
+    "WordObjectID": 51,
+    "TextString": "meet",
+    "HashCode": -17647630
+  },
+  {
+    "WordObjectID": 52,
+    "TextString": "someone",
+    "HashCode": -2055067956
+  },
+  {
+    "WordObjectID": 53,
+    "TextString": "say",
+    "HashCode": 516848429
+  },
+  {
+    "WordObjectID": 54,
+    "TextString": "hello",
+    "HashCode": -1698592682
+  },
+  {
+    "WordObjectID": 55,
+    "TextString": "what",
+    "HashCode": -1184599619
+  },
+  {
+    "WordObjectID": 56,
+    "TextString": "do",
+    "HashCode": -1199532735
+  },
+  {
+    "WordObjectID": 57,
+    "TextString": "mean",
+    "HashCode": 865161052
+  },
+  {
+    "WordObjectID": 58,
+    "TextString": "by",
+    "HashCode": -1651229183
+  },
+  {
+    "WordObjectID": 59,
+    "TextString": "not",
+    "HashCode": 2055756522
+  },
+  {
+    "WordObjectID": 60,
+    "TextString": "care",
+    "HashCode": 371996806
+  },
+  {
+    "WordObjectID": 61,
+    "TextString": "does",
+    "HashCode": 824600442
+  },
+  {
+    "WordObjectID": 62,
+    "TextString": "make",
+    "HashCode": 1012794706
+  },
+  {
+    "WordObjectID": 63,
+    "TextString": "wanit",
+    "HashCode": 190662815
+  },
+  {
+    "WordObjectID": 64,
+    "TextString": "ist",
+    "HashCode": -1092707244
+  },
+  {
+    "WordObjectID": 65,
+    "TextString": "go",
+    "HashCode": 1045714361
+  },
+  {
+    "WordObjectID": 66,
+    "TextString": "who",
+    "HashCode": -71728509
+  },
+  {
+    "WordObjectID": 67,
+    "TextString": "he",
+    "HashCode": 483122383
+  },
+  {
+    "WordObjectID": 68,
+    "TextString": "she",
+    "HashCode": 1315935848
+  },
+  {
+    "WordObjectID": 69,
+    "TextString": "are",
+    "HashCode": 854233516
+  },
+  {
+    "WordObjectID": 70,
+    "TextString": "talking",
+    "HashCode": 1570491112
+  },
+  {
+    "WordObjectID": 71,
+    "TextString": "know",
+    "HashCode": 1335874531
+  },
+  {
+    "WordObjectID": 72,
+    "TextString": "love",
+    "HashCode": 1764917151
+  },
+  {
+    "WordObjectID": 73,
+    "TextString": "leave",
+    "HashCode": 2110860220
+  },
+  {
+    "WordObjectID": 74,
+    "TextString": "me",
+    "HashCode": 1573357453
+  },
+  {
+    "WordObjectID": 75,
+    "TextString": "alone",
+    "HashCode": -961483393
+  },
+  {
+    "WordObjectID": 76,
+    "TextString": "can",
+    "HashCode": 1491303883
+  },
+  {
+    "WordObjectID": 77,
+    "TextString": "explain",
+    "HashCode": 145844693
+  },
+  {
+    "WordObjectID": 78,
+    "TextString": "why",
+    "HashCode": -301604300
+  },
+  {
+    "WordObjectID": 79,
+    "TextString": "didnt",
+    "HashCode": 1266926218
+  },
+  {
+    "WordObjectID": 80,
+    "TextString": "expect",
+    "HashCode": 1625585465
+  },
+  {
+    "WordObjectID": 81,
+    "TextString": "were",
+    "HashCode": 314023350
+  },
+  {
+    "WordObjectID": 82,
+    "TextString": "right",
+    "HashCode": -1930627343
+  },
+  {
+    "WordObjectID": 83,
+    "TextString": "was",
+    "HashCode": 460795993
+  },
+  {
+    "WordObjectID": 84,
+    "TextString": "wrong",
+    "HashCode": 1583389694
+  },
+  {
+    "WordObjectID": 85,
+    "TextString": "run",
+    "HashCode": -741687368
+  },
+  {
+    "WordObjectID": 86,
+    "TextString": "away",
+    "HashCode": -162814556
+  },
+  {
+    "WordObjectID": 87,
+    "TextString": "want",
+    "HashCode": 794383935
+  },
+  {
+    "WordObjectID": 88,
+    "TextString": "how",
+    "HashCode": -42084062
+  },
+  {
+    "WordObjectID": 89,
+    "TextString": "did",
+    "HashCode": -626233170
+  },
+  {
+    "WordObjectID": 90,
+    "TextString": "disagree",
+    "HashCode": -1457627868
+  },
+  {
+    "WordObjectID": 91,
+    "TextString": "think",
+    "HashCode": -1100530191
+  },
+  {
+    "WordObjectID": 92,
+    "TextString": "so",
+    "HashCode": -1098070288
+  },
+  {
+    "WordObjectID": 93,
+    "TextString": "am",
+    "HashCode": -1190729267
+  },
+  {
+    "WordObjectID": 94,
+    "TextString": "sure",
+    "HashCode": -107705464
+  },
+  {
+    "WordObjectID": 95,
+    "TextString": "certain",
+    "HashCode": -547947715
+  },
+  {
+    "WordObjectID": 96,
+    "TextString": "remember",
+    "HashCode": -1325578661
+  },
+  {
+    "WordObjectID": 97,
+    "TextString": "forgot",
+    "HashCode": -2047478573
+  },
+  {
+    "WordObjectID": 98,
+    "TextString": "now",
+    "HashCode": 431817794
+  },
+  {
+    "WordObjectID": 99,
+    "TextString": "see",
+    "HashCode": 394441492
+  },
+  {
+    "WordObjectID": 100,
+    "TextString": "sounds",
+    "HashCode": -1815612908
+  },
+  {
+    "WordObjectID": 101,
+    "TextString": "could",
+    "HashCode": 1512509743
+  },
+  {
+    "WordObjectID": 102,
+    "TextString": "be",
+    "HashCode": -889646555
+  },
+  {
+    "WordObjectID": 103,
+    "TextString": "true",
+    "HashCode": 1284926044
+  },
+  {
+    "WordObjectID": 104,
+    "TextString": "it",
+    "HashCode": 1899661521
+  },
+  {
+    "WordObjectID": 105,
+    "TextString": "possible",
+    "HashCode": -2090953493
+  },
+  {
+    "WordObjectID": 106,
+    "TextString": "impossible",
+    "HashCode": 344568944
+  },
+  {
+    "WordObjectID": 107,
+    "TextString": "suppose",
+    "HashCode": -871220002
+  },
+  {
+    "WordObjectID": 108,
+    "TextString": "guess",
+    "HashCode": -1760120822
+  },
+  {
+    "WordObjectID": 109,
+    "TextString": "maybe",
+    "HashCode": 133330229
+  },
+  {
+    "WordObjectID": 110,
+    "TextString": "probably",
+    "HashCode": 284591170
+  },
+  {
+    "WordObjectID": 111,
+    "TextString": "definitely",
+    "HashCode": -1697932667
+  },
+  {
+    "WordObjectID": 112,
+    "TextString": "of",
+    "HashCode": -1617848885
+  },
+  {
+    "WordObjectID": 113,
+    "TextString": "course",
+    "HashCode": 279994090
+  },
+  {
+    "WordObjectID": 114,
+    "TextString": "absolutely",
+    "HashCode": -335652548
+  },
+  {
+    "WordObjectID": 115,
+    "TextString": "necessarily",
+    "HashCode": 691225432
+  },
+  {
+    "WordObjectID": 116,
+    "TextString": "depends",
+    "HashCode": -1532048390
+  },
+  {
+    "WordObjectID": 117,
+    "TextString": "exactly",
+    "HashCode": 1466837926
+  },
+  {
+    "WordObjectID": 118,
+    "TextString": "happened",
+    "HashCode": -1479094572
+  },
+  {
+    "WordObjectID": 119,
+    "TextString": "happening",
+    "HashCode": 1968147388
+  },
+  {
+    "WordObjectID": 120,
+    "TextString": "will",
+    "HashCode": 165814056
+  },
+  {
+    "WordObjectID": 121,
+    "TextString": "happen",
+    "HashCode": 991124098
+  },
+  {
+    "WordObjectID": 122,
+    "TextString": "should",
+    "HashCode": -1326340198
+  },
+  {
+    "WordObjectID": 123,
+    "TextString": "this",
+    "HashCode": 826708147
+  },
+  {
+    "WordObjectID": 124,
+    "TextString": "doing",
+    "HashCode": -1359577792
+  },
+  {
+    "WordObjectID": 125,
+    "TextString": "need",
+    "HashCode": 1771766470
+  },
+  {
+    "WordObjectID": 126,
+    "TextString": "next",
+    "HashCode": 1652446570
+  },
+  {
+    "WordObjectID": 127,
+    "TextString": "comes",
+    "HashCode": 1570344045
+  },
+  {
+    "WordObjectID": 128,
+    "TextString": "changed",
+    "HashCode": 935586918
+  },
+  {
+    "WordObjectID": 129,
+    "TextString": "went",
+    "HashCode": -1504327557
+  },
+  {
+    "WordObjectID": 130,
+    "TextString": "different",
+    "HashCode": 1279884872
+  },
+  {
+    "WordObjectID": 131,
+    "TextString": "point",
+    "HashCode": 309530029
+  },
+  {
+    "WordObjectID": 132,
+    "TextString": "makes",
+    "HashCode": -791514162
+  },
+  {
+    "WordObjectID": 133,
+    "TextString": "trying",
+    "HashCode": -131556737
+  },
+  {
+    "WordObjectID": 134,
+    "TextString": "knows",
+    "HashCode": -988014771
+  },
+  {
+    "WordObjectID": 135,
+    "TextString": "cares",
+    "HashCode": 987121075
+  },
+  {
+    "WordObjectID": 136,
+    "TextString": "said",
+    "HashCode": 1278975766
+  },
+  {
+    "WordObjectID": 137,
+    "TextString": "told",
+    "HashCode": -409645914
+  },
+  {
+    "WordObjectID": 138,
+    "TextString": "wants",
+    "HashCode": -976513515
+  },
+  {
+    "WordObjectID": 139,
+    "TextString": "which",
+    "HashCode": -170622560
+  },
+  {
+    "WordObjectID": 140,
+    "TextString": "one",
+    "HashCode": -1653212896
+  },
+  {
+    "WordObjectID": 141,
+    "TextString": "better",
+    "HashCode": 1344519504
+  },
+  {
+    "WordObjectID": 142,
+    "TextString": "prefer",
+    "HashCode": -772551412
+  },
+  {
+    "WordObjectID": 143,
+    "TextString": "where",
+    "HashCode": -1941481916
+  },
+  {
+    "WordObjectID": 144,
+    "TextString": "belong",
+    "HashCode": 543511263
+  },
+  {
+    "WordObjectID": 145,
+    "TextString": "come",
+    "HashCode": 650062934
+  },
+  {
+    "WordObjectID": 146,
+    "TextString": "everyone",
+    "HashCode": 839384059
+  },
+  {
+    "WordObjectID": 147,
+    "TextString": "we",
+    "HashCode": -1719007086
+  },
+  {
+    "WordObjectID": 148,
+    "TextString": "begin",
+    "HashCode": -564091383
+  },
+  {
+    "WordObjectID": 149,
+    "TextString": "end",
+    "HashCode": 1457891789
+  },
+  {
+    "WordObjectID": 150,
+    "TextString": "going",
+    "HashCode": 1405785749
+  },
+  {
+    "WordObjectID": 151,
+    "TextString": "start",
+    "HashCode": 764665411
+  },
+  {
+    "WordObjectID": 152,
+    "TextString": "coming",
+    "HashCode": -1131805741
+  },
+  {
+    "WordObjectID": 153,
+    "TextString": "last",
+    "HashCode": 973926066
+  },
+  {
+    "WordObjectID": 154,
+    "TextString": "time",
+    "HashCode": -1386005108
+  },
+  {
+    "WordObjectID": 155,
+    "TextString": "find",
+    "HashCode": -120984495
+  },
+  {
+    "WordObjectID": 156,
+    "TextString": "out",
+    "HashCode": -559160672
+  },
+  {
+    "WordObjectID": 157,
+    "TextString": "would",
+    "HashCode": 1809894330
+  },
+  {
+    "WordObjectID": 158,
+    "TextString": "matter",
+    "HashCode": 1691430548
+  },
+  {
+    "WordObjectID": 159,
+    "TextString": "asking",
+    "HashCode": 1042984600
+  },
+  {
+    "WordObjectID": 160,
+    "TextString": "here",
+    "HashCode": 759735053
+  },
+  {
+    "WordObjectID": 161,
+    "TextString": "leaving",
+    "HashCode": -524163250
+  },
+  {
+    "WordObjectID": 162,
+    "TextString": "important",
+    "HashCode": 1428472411
+  },
+  {
+    "WordObjectID": 163,
+    "TextString": "tell",
+    "HashCode": -1860473609
+  },
+  {
+    "WordObjectID": 164,
+    "TextString": "work",
+    "HashCode": 1291030937
+  },
+  {
+    "WordObjectID": 165,
+    "TextString": "help",
+    "HashCode": -240484528
+  },
+  {
+    "WordObjectID": 166,
+    "TextString": "long",
+    "HashCode": 2034194544
+  },
+  {
+    "WordObjectID": 167,
+    "TextString": "take",
+    "HashCode": -2100570834
+  },
+  {
+    "WordObjectID": 168,
+    "TextString": "much",
+    "HashCode": -644589370
+  },
+  {
+    "WordObjectID": 169,
+    "TextString": "enough",
+    "HashCode": -300736924
+  },
+  {
+    "WordObjectID": 170,
+    "TextString": "far",
+    "HashCode": 696518717
+  },
+  {
+    "WordObjectID": 171,
+    "TextString": "often",
+    "HashCode": 745552049
+  },
+  {
+    "WordObjectID": 172,
+    "TextString": "respond",
+    "HashCode": 1230918523
+  },
+  {
+    "WordObjectID": 173,
+    "TextString": "more",
+    "HashCode": 179192251
+  },
+  {
+    "WordObjectID": 174,
+    "TextString": "a",
+    "HashCode": 1266745586
+  },
+  {
+    "WordObjectID": 175,
+    "TextString": "moment",
+    "HashCode": 1888095404
+  },
+  {
+    "WordObjectID": 176,
+    "TextString": "try",
+    "HashCode": 114637107
+  },
+  {
+    "WordObjectID": 177,
+    "TextString": "stay",
+    "HashCode": 1780474376
+  },
+  {
+    "WordObjectID": 178,
+    "TextString": "stop",
+    "HashCode": 1332937437
+  },
+  {
+    "WordObjectID": 179,
+    "TextString": "continue",
+    "HashCode": 1050861895
+  },
+  {
+    "WordObjectID": 180,
+    "TextString": "mind",
+    "HashCode": 551010188
+  },
+  {
+    "WordObjectID": 181,
+    "TextString": "made",
+    "HashCode": 279921564
+  },
+  {
+    "WordObjectID": 182,
+    "TextString": "mistake",
+    "HashCode": -296470155
+  },
+  {
+    "WordObjectID": 183,
+    "TextString": "decision",
+    "HashCode": 987463660
+  },
+  {
+    "WordObjectID": 184,
+    "TextString": "have",
+    "HashCode": 1747327978
+  },
+  {
+    "WordObjectID": 185,
+    "TextString": "an",
+    "HashCode": 1257929878
+  },
+  {
+    "WordObjectID": 186,
+    "TextString": "idea",
+    "HashCode": -1099022340
+  },
+  {
+    "WordObjectID": 187,
+    "TextString": "no",
+    "HashCode": 871529074
+  },
+  {
+    "WordObjectID": 188,
+    "TextString": "choice",
+    "HashCode": -218167018
+  },
+  {
+    "WordObjectID": 189,
+    "TextString": "decide",
+    "HashCode": -1242674775
+  },
+  {
+    "WordObjectID": 190,
+    "TextString": "handle",
+    "HashCode": 1610147014
+  },
+  {
+    "WordObjectID": 191,
+    "TextString": "wait",
+    "HashCode": 1025908900
+  },
+  {
+    "WordObjectID": 192,
+    "TextString": "please",
+    "HashCode": -384472302
+  },
+  {
+    "WordObjectID": 193,
+    "TextString": "listen",
+    "HashCode": 1228587664
+  },
+  {
+    "WordObjectID": 194,
+    "TextString": "careful",
+    "HashCode": -903859305
+  },
+  {
+    "WordObjectID": 195,
+    "TextString": "repeat",
+    "HashCode": -420133541
+  },
+  {
+    "WordObjectID": 196,
+    "TextString": "again",
+    "HashCode": 216335306
+  },
+  {
+    "WordObjectID": 197,
+    "TextString": "show",
+    "HashCode": 866582806
+  },
+  {
+    "WordObjectID": 198,
+    "TextString": "let",
+    "HashCode": 995481861
+  },
+  {
+    "WordObjectID": 199,
+    "TextString": "give",
+    "HashCode": 376407792
+  },
+  {
+    "WordObjectID": 200,
+    "TextString": "chance",
+    "HashCode": -206098499
+  },
+  {
+    "WordObjectID": 201,
+    "TextString": "forgive",
+    "HashCode": -1730567422
+  },
+  {
+    "WordObjectID": 202,
+    "TextString": "worry",
+    "HashCode": 971068109
+  },
+  {
+    "WordObjectID": 203,
+    "TextString": "back",
+    "HashCode": -2066550384
+  },
+  {
+    "WordObjectID": 204,
+    "TextString": "follow",
+    "HashCode": -1636057758
+  },
+  {
+    "WordObjectID": 205,
+    "TextString": "look",
+    "HashCode": -2077449481
+  },
+  {
+    "WordObjectID": 206,
+    "TextString": "at",
+    "HashCode": -1998548509
+  },
+  {
+    "WordObjectID": 207,
+    "TextString": "watch",
+    "HashCode": -1900390431
+  },
+  {
+    "WordObjectID": 208,
+    "TextString": "quiet",
+    "HashCode": -1530928335
+  },
+  {
+    "WordObjectID": 209,
+    "TextString": "calm",
+    "HashCode": -519759263
+  },
+  {
+    "WordObjectID": 210,
+    "TextString": "down",
+    "HashCode": 1957603201
+  },
+  {
+    "WordObjectID": 211,
+    "TextString": "slow",
+    "HashCode": -927588190
+  },
+  {
+    "WordObjectID": 212,
+    "TextString": "hurry",
+    "HashCode": -149538563
+  },
+  {
+    "WordObjectID": 213,
+    "TextString": "up",
+    "HashCode": 2053760235
+  },
+  {
+    "WordObjectID": 214,
+    "TextString": "keep",
+    "HashCode": 1227525743
+  },
+  {
+    "WordObjectID": 215,
+    "TextString": "move",
+    "HashCode": 2037222222
+  },
+  {
+    "WordObjectID": 216,
+    "TextString": "touch",
+    "HashCode": -1388020834
+  },
+  {
+    "WordObjectID": 217,
+    "TextString": "too",
+    "HashCode": -1772727726
+  },
+  {
+    "WordObjectID": 218,
+    "TextString": "worse",
+    "HashCode": -55733357
+  },
+  {
+    "WordObjectID": 219,
+    "TextString": "strange",
+    "HashCode": -1803791497
+  },
+  {
+    "WordObjectID": 220,
+    "TextString": "interesting",
+    "HashCode": -1126707559
+  },
+  {
+    "WordObjectID": 221,
+    "TextString": "amazing",
+    "HashCode": -896060932
+  },
+  {
+    "WordObjectID": 222,
+    "TextString": "terrible",
+    "HashCode": -1089784690
+  },
+  {
+    "WordObjectID": 223,
+    "TextString": "unfortunate",
+    "HashCode": 1418221621
+  },
+  {
+    "WordObjectID": 224,
+    "TextString": "ridiculous",
+    "HashCode": 291694468
+  },
+  {
+    "WordObjectID": 225,
+    "TextString": "hilarious",
+    "HashCode": 1165102430
+  },
+  {
+    "WordObjectID": 226,
+    "TextString": "disappointing",
+    "HashCode": -1267332354
+  },
+  {
+    "WordObjectID": 227,
+    "TextString": "surprising",
+    "HashCode": -1051588164
+  },
+  {
+    "WordObjectID": 228,
+    "TextString": "unexpected",
+    "HashCode": 1924968636
+  },
+  {
+    "WordObjectID": 229,
+    "TextString": "familiar",
+    "HashCode": -1762721313
+  },
+  {
+    "WordObjectID": 230,
+    "TextString": "unusual",
+    "HashCode": -1098140839
+  },
+  {
+    "WordObjectID": 231,
+    "TextString": "normal",
+    "HashCode": -1373849596
+  },
+  {
+    "WordObjectID": 232,
+    "TextString": "obvious",
+    "HashCode": 2012969084
+  },
+  {
+    "WordObjectID": 233,
+    "TextString": "confusing",
+    "HashCode": 1215290576
+  },
+  {
+    "WordObjectID": 234,
+    "TextString": "complicated",
+    "HashCode": -1885518227
+  },
+  {
+    "WordObjectID": 235,
+    "TextString": "simple",
+    "HashCode": 1014919469
+  },
+  {
+    "WordObjectID": 236,
+    "TextString": "irrelevant",
+    "HashCode": 88554543
+  },
+  {
+    "WordObjectID": 237,
+    "TextString": "unnecessary",
+    "HashCode": 396807760
+  },
+  {
+    "WordObjectID": 238,
+    "TextString": "acceptable",
+    "HashCode": 1037663931
+  },
+  {
+    "WordObjectID": 239,
+    "TextString": "unacceptable",
+    "HashCode": 1004955958
+  },
+  {
+    "WordObjectID": 240,
+    "TextString": "unfair",
+    "HashCode": 81364614
+  },
+  {
+    "WordObjectID": 241,
+    "TextString": "fair",
+    "HashCode": 1276420563
+  },
+  {
+    "WordObjectID": 242,
+    "TextString": "happy",
+    "HashCode": 1511579799
+  },
+  {
+    "WordObjectID": 243,
+    "TextString": "sad",
+    "HashCode": 2039272142
+  },
+  {
+    "WordObjectID": 244,
+    "TextString": "angry",
+    "HashCode": -1939363470
+  },
+  {
+    "WordObjectID": 245,
+    "TextString": "upset",
+    "HashCode": 941904634
+  },
+  {
+    "WordObjectID": 246,
+    "TextString": "frustrated",
+    "HashCode": 1854804659
+  },
+  {
+    "WordObjectID": 247,
+    "TextString": "confused",
+    "HashCode": 903122218
+  },
+  {
+    "WordObjectID": 248,
+    "TextString": "worried",
+    "HashCode": -772365045
+  },
+  {
+    "WordObjectID": 249,
+    "TextString": "scared",
+    "HashCode": -1951914781
+  },
+  {
+    "WordObjectID": 250,
+    "TextString": "excited",
+    "HashCode": -1316474176
+  },
+  {
+    "WordObjectID": 251,
+    "TextString": "surprised",
+    "HashCode": 1273761154
+  },
+  {
+    "WordObjectID": 252,
+    "TextString": "disappointed",
+    "HashCode": -1311641924
+  },
+  {
+    "WordObjectID": 253,
+    "TextString": "embarrassed",
+    "HashCode": -1936396996
+  },
+  {
+    "WordObjectID": 254,
+    "TextString": "exhausted",
+    "HashCode": 1164418034
+  },
+  {
+    "WordObjectID": 255,
+    "TextString": "bored",
+    "HashCode": -1810574433
+  },
+  {
+    "WordObjectID": 256,
+    "TextString": "curious",
+    "HashCode": 641569221
+  },
+  {
+    "WordObjectID": 257,
+    "TextString": "interested",
+    "HashCode": -628689545
+  },
+  {
+    "WordObjectID": 258,
+    "TextString": "uncomfortable",
+    "HashCode": 1735712533
+  },
+  {
+    "WordObjectID": 259,
+    "TextString": "relieved",
+    "HashCode": 1635816671
+  },
+  {
+    "WordObjectID": 260,
+    "TextString": "grateful",
+    "HashCode": -143082495
+  },
+  {
+    "WordObjectID": 261,
+    "TextString": "sorry",
+    "HashCode": -284253282
+  },
+  {
+    "WordObjectID": 262,
+    "TextString": "serious",
+    "HashCode": 197935969
+  },
+  {
+    "WordObjectID": 263,
+    "TextString": "joking",
+    "HashCode": 71407523
+  },
+  {
+    "WordObjectID": 264,
+    "TextString": "ready",
+    "HashCode": 1113535275
+  },
+  {
+    "WordObjectID": 265,
+    "TextString": "busy",
+    "HashCode": -1415606579
+  },
+  {
+    "WordObjectID": 266,
+    "TextString": "available",
+    "HashCode": 751224471
+  },
+  {
+    "WordObjectID": 267,
+    "TextString": "lost",
+    "HashCode": -1553337312
+  },
+  {
+    "WordObjectID": 268,
+    "TextString": "stuck",
+    "HashCode": -1575252219
+  },
+  {
+    "WordObjectID": 269,
+    "TextString": "finished",
+    "HashCode": -1732186109
+  },
+  {
+    "WordObjectID": 270,
+    "TextString": "done",
+    "HashCode": 2090309706
+  },
+  {
+    "WordObjectID": 271,
+    "TextString": "thank",
+    "HashCode": -1774894784
+  },
+  {
+    "WordObjectID": 272,
+    "TextString": "welcome",
+    "HashCode": 1408843474
+  },
+  {
+    "WordObjectID": 273,
+    "TextString": "glad",
+    "HashCode": -2073250537
+  },
+  {
+    "WordObjectID": 274,
+    "TextString": "appreciate",
+    "HashCode": 1096969567
+  },
+  {
+    "WordObjectID": 275,
+    "TextString": "respect",
+    "HashCode": -484752017
+  },
+  {
+    "WordObjectID": 276,
+    "TextString": "miss",
+    "HashCode": -1191550201
+  },
+  {
+    "WordObjectID": 277,
+    "TextString": "support",
+    "HashCode": 1879420333
+  },
+  {
+    "WordObjectID": 278,
+    "TextString": "hear",
+    "HashCode": -1277062584
+  },
+  {
+    "WordObjectID": 279,
+    "TextString": "same",
+    "HashCode": -401784358
+  },
+  {
+    "WordObjectID": 280,
+    "TextString": "differently",
+    "HashCode": 823508825
+  },
+  {
+    "WordObjectID": 281,
+    "TextString": "blame",
+    "HashCode": -1624719421
+  },
+  {
+    "WordObjectID": 282,
+    "TextString": "matters",
+    "HashCode": 1939599620
+  },
+  {
+    "WordObjectID": 283,
+    "TextString": "okay",
+    "HashCode": 1877515916
+  },
+  {
+    "WordObjectID": 284,
+    "TextString": "listening",
+    "HashCode": 1857517964
+  },
+  {
+    "WordObjectID": 285,
+    "TextString": "paying",
+    "HashCode": 23619643
+  },
+  {
+    "WordObjectID": 286,
+    "TextString": "attention",
+    "HashCode": -176955162
+  },
+  {
+    "WordObjectID": 287,
+    "TextString": "kidding",
+    "HashCode": 1178897966
+  },
+  {
+    "WordObjectID": 288,
+    "TextString": "recognize",
+    "HashCode": 918138422
+  },
+  {
+    "WordObjectID": 289,
+    "TextString": "anything",
+    "HashCode": -140317144
+  },
+  {
+    "WordObjectID": 290,
+    "TextString": "really",
+    "HashCode": 1802939523
+  },
+  {
+    "WordObjectID": 291,
+    "TextString": "talk",
+    "HashCode": 1248583914
+  },
+  {
+    "WordObjectID": 292,
+    "TextString": "well",
+    "HashCode": 806044394
+  },
+  {
+    "WordObjectID": 293,
+    "TextString": "like",
+    "HashCode": 1394946162
+  },
+  {
+    "WordObjectID": 294,
+    "TextString": "waiting",
+    "HashCode": 227926199
+  },
+  {
+    "WordObjectID": 295,
+    "TextString": "anymore",
+    "HashCode": 1637249762
+  },
+  {
+    "WordObjectID": 296,
+    "TextString": "thought",
+    "HashCode": 1281608323
+  },
+  {
+    "WordObjectID": 297,
+    "TextString": "meant",
+    "HashCode": -1365397861
+  },
+  {
+    "WordObjectID": 298,
+    "TextString": "heard",
+    "HashCode": 884286219
+  },
+  {
+    "WordObjectID": 299,
+    "TextString": "expected",
+    "HashCode": -1200175128
+  },
+  {
+    "WordObjectID": 300,
+    "TextString": "works",
+    "HashCode": -130136305
+  },
+  {
+    "WordObjectID": 301,
+    "TextString": "something",
+    "HashCode": 1862745320
+  },
+  {
+    "WordObjectID": 302,
+    "TextString": "has",
+    "HashCode": 315148449
+  },
+  {
+    "WordObjectID": 303,
+    "TextString": "add",
+    "HashCode": -1324963842
+  },
+  {
+    "WordObjectID": 304,
+    "TextString": "nothing",
+    "HashCode": 727389343
+  },
+  {
+    "WordObjectID": 305,
+    "TextString": "everything",
+    "HashCode": 646667425
+  },
+  {
+    "WordObjectID": 306,
+    "TextString": "fine",
+    "HashCode": 201441341
+  },
+  {
+    "WordObjectID": 307,
+    "TextString": "happens",
+    "HashCode": 646053107
+  },
+  {
+    "WordObjectID": 308,
+    "TextString": "sometimes",
+    "HashCode": -1618737534
+  },
+  {
+    "WordObjectID": 309,
+    "TextString": "worked",
+    "HashCode": 1044033988
+  },
+  {
+    "WordObjectID": 310,
+    "TextString": "before",
+    "HashCode": 951239613
+  },
+  {
+    "WordObjectID": 311,
+    "TextString": "might",
+    "HashCode": -1436799149
+  },
+  {
+    "WordObjectID": 312,
+    "TextString": "working",
+    "HashCode": -944437040
+  },
+  {
+    "WordObjectID": 313,
+    "TextString": "over",
+    "HashCode": 486103548
+  },
+  {
+    "WordObjectID": 314,
+    "TextString": "late",
+    "HashCode": 203902426
+  },
+  {
+    "WordObjectID": 315,
+    "TextString": "early",
+    "HashCode": 1485929917
+  },
+  {
+    "WordObjectID": 316,
+    "TextString": "turn",
+    "HashCode": -265683100
+  },
+  {
+    "WordObjectID": 317,
+    "TextString": "your",
+    "HashCode": 442437318
+  },
+  {
+    "WordObjectID": 318,
+    "TextString": "fault",
+    "HashCode": -1420641033
+  }
+]

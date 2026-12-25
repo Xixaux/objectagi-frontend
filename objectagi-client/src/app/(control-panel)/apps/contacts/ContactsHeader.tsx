@@ -3,45 +3,27 @@
 
 import Input from '@mui/material/Input';
 import Typography from '@mui/material/Typography';
-import { motion } from 'framer-motion'; // Corrected import (framer-motion, not motion/react)
+import { motion } from 'framer-motion';
 import Button from '@mui/material/Button';
 import NavLinkAdapter from '@objectagi/core/NavLinkAdapter';
 import ObjectAGISvgIcon from '@objectagi/core/ObjectAGISvgIcon';
 import Box from '@mui/material/Box';
-import { useAppDispatch, useAppSelector } from 'src/store/hooks';
-import { ChangeEvent, useEffect, useState } from 'react';
+import { ChangeEvent } from 'react';
 import PageBreadcrumb from 'src/components/PageBreadcrumb';
-import { setSearchText, resetSearchText, selectSearchText } from './contactsAppSlice';
-import { Contact, selectFilteredContactList, fetchContactsList } from './ContactsApi';
+import ObjectAGIUtils from '@objectagi/utils';
+import { useGetMessengerContactsQuery } from '../messenger/MessengerApi';
 
-function ContactsHeader() {
-  const dispatch = useAppDispatch();
-  const searchText = useAppSelector(selectSearchText);
-  const [contacts, setContacts] = useState<Contact[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const filteredData = useAppSelector(selectFilteredContactList(contacts));
+type ContactsHeaderProps = {
+  searchText: string;
+  onSearchChange: (value: string) => void;
+};
 
-  useEffect(() => {
-    async function loadContacts() {
-      try {
-        const data = await fetchContactsList();
-        setContacts(data);
-        setIsLoading(false);
-      } catch (error) {
-        console.error('Failed to load contacts:', error);
-        setIsLoading(false);
-      }
-    }
-    loadContacts();
+function ContactsHeader({ searchText, onSearchChange }: ContactsHeaderProps) {
+  const { data: contacts = [] } = useGetMessengerContactsQuery();
 
-    return () => {
-      dispatch(resetSearchText());
-    };
-  }, [dispatch]);
-
-  if (isLoading) {
-    return null;
-  }
+  const filteredData = searchText.length === 0
+    ? contacts
+    : ObjectAGIUtils.filterArrayByString([...contacts], searchText);
 
   return (
     <div className="p-6 sm:p-8 w-full">
@@ -85,7 +67,7 @@ function ContactsHeader() {
             inputProps={{
               'aria-label': 'Search',
             }}
-            onChange={(ev: ChangeEvent<HTMLInputElement>) => dispatch(setSearchText(ev.target.value))}
+            onChange={(ev: ChangeEvent<HTMLInputElement>) => onSearchChange(ev.target.value)}
           />
         </Box>
         <Button

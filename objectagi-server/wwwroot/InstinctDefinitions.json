@@ -1,0 +1,61 @@
+[
+  {
+    "InstinctID": 1,
+    "InstinctName": "a",
+    "InstinctDefinition": "Strong drive to pursue and capture moving targets",
+    "DefaultPrimalIntensity": 8.7,
+    "ActiveIntensity": 9.2,
+    "EventActivation": "Seeing fast-moving small objects"
+  },
+  {
+    "InstinctID": 2,
+    "InstinctName": "b",
+    "InstinctDefinition": "Impulse to protect personal space and resources from intruders",
+    "DefaultPrimalIntensity": 6.4,
+    "ActiveIntensity": 8.1,
+    "EventActivation": "Unknown person/animal entering core area"
+  },
+  {
+    "InstinctID": 3,
+    "InstinctName": "c",
+    "InstinctDefinition": "Attraction to new smells, sights, and experiences",
+    "DefaultPrimalIntensity": 5.9,
+    "ActiveIntensity": 7.5,
+    "EventActivation": "Encountering unfamiliar objects or environments"
+  },
+  {
+    "InstinctID": 4,
+    "InstinctName": "instinct to reciprocate",
+    "InstinctDefinition": "INSTINCT DEFINITION",
+    "DefaultPrimalIntensity": 5.9,
+    "ActiveIntensity": 7.5,
+    "EventActivation": "ACTIVATION"
+  },
+  {
+    "InstinctID": 4,
+    "InstinctName": "NAME",
+    "InstinctDefinition": "INSTINCT DEFINITION",
+    "DefaultPrimalIntensity": 5.9,
+    "ActiveIntensity": 7.5,
+    "EventActivation": "ACTIVATION"
+  },
+  {
+    "InstinctID": 4,
+    "InstinctName": "NAME",
+    "InstinctDefinition": "INSTINCT DEFINITION",
+    "DefaultPrimalIntensity": 5.9,
+    "ActiveIntensity": 7.5,
+    "EventActivation": "ACTIVATION"
+  }
+
+
+
+
+
+
+
+
+
+
+
+]

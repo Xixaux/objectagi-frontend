@@ -1,4 +1,4 @@
-// File: ContactsApp.tsx
+// File: src/app/(control-panel)/apps/contacts/ContactsApp.tsx
 'use client';
 
 import ObjectAGIPageSimple from '@objectagi/core/ObjectAGIPageSimple';
@@ -33,16 +33,18 @@ function ContactsApp(props: ContactsAppProps) {
   const [rightSidebarOpen, setRightSidebarOpen] = useState(false);
   const [countries, setCountries] = useState<Country[]>([]);
   const [tags, setTags] = useState<Tag[]>([]);
+  
+  // Lifted search state so header and list stay perfectly synchronized
+  const [searchText, setSearchText] = useState('');
+
   const pageLayout = useRef(null);
   const isMobile = useThemeMediaQuery((theme) => theme.breakpoints.down('lg'));
 
   useEffect(() => {
-    console.log('Route params changed:', routeParams);
     setRightSidebarOpen(!!routeParams.contactId);
   }, [routeParams]);
 
   useEffect(() => {
-    console.log('Fetching countries and tags');
     async function loadData() {
       try {
         const [countriesData, tagsData] = await Promise.all([fetchCountries(), fetchTags()]);
@@ -57,8 +59,8 @@ function ContactsApp(props: ContactsAppProps) {
 
   return (
     <Root
-      header={<ContactsHeader />}
-      content={<ContactsList />}
+      header={<ContactsHeader searchText={searchText} onSearchChange={setSearchText} />}
+      content={<ContactsList searchText={searchText} />}
       ref={pageLayout}
       rightSidebarContent={<ContactsSidebarContent countries={countries} tags={tags}>{children}</ContactsSidebarContent>}
       rightSidebarOpen={rightSidebarOpen}

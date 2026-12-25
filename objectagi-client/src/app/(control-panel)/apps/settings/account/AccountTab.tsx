@@ -10,13 +10,14 @@ import TextField from '@mui/material/TextField';
 import InputAdornment from '@mui/material/InputAdornment';
 import ObjectAGISvgIcon from '@objectagi/core/ObjectAGISvgIcon';
 import _ from 'lodash';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Alert from '@mui/material/Alert';
-import { Box, Avatar, Select, MenuItem, FormControl, InputLabel } from '@mui/material'; // Added Select, MenuItem, FormControl, InputLabel
+import { Box, Avatar, Select, MenuItem, FormControl, InputLabel, CircularProgress, Paper } from '@mui/material';
 import { styled } from '@mui/material/styles';
 import PhotoCameraIcon from '@mui/icons-material/PhotoCamera';
+import { useSession } from 'next-auth/react';
 
-// --- Avatar Component Styling and Logic (from previous step) ---
+// --- Avatar Component Styling and Logic ---
 
 const VisuallyHiddenInput = styled('input')({
     clip: 'rect(0 0 0 0)',
@@ -126,7 +127,6 @@ type FormType = {
     phone: string;
     country: string;
     language: string;
-    // New Fields
     primaryUse: string;
     industry: string;
 };
@@ -141,18 +141,13 @@ const defaultValues: FormType = {
     phone: '',
     country: '',
     language: '',
-    // New Fields
     primaryUse: '',
     industry: ''
 };
 
-// Dummy data for select fields
 const useOptions = ['Personal Project', 'Work/Company Project', 'Education/Learning', 'Other'];
 const industryOptions = ['Technology', 'Finance', 'Healthcare', 'Manufacturing', 'Education', 'Other'];
 
-/**
- * Form Validation Schema Update
- */
 const schema = z.object({
     name: z.string().nonempty('Name is required'),
     username: z.string().nonempty('Username is required'),
@@ -163,13 +158,22 @@ const schema = z.object({
     phone: z.string().nonempty('Phone is required'),
     country: z.string().nonempty('Country is required'),
     language: z.string().nonempty('Language is required'),
-    // New Fields
     primaryUse: z.string().nonempty('Primary Use is required'),
     industry: z.string().nonempty('Industry is required')
 });
 
 function AccountTab() {
+    const { data: session, status } = useSession();
     const [message, setMessage] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
+    const [isLoadingData, setIsLoadingData] = useState(true);
+    
+    // DIAGNOSTIC STATE: Holds the exact raw JSON response from backend
+    const [rawApiResponse, setRawApiResponse] = useState<string>('Loading raw data...');
+    
+    const [userRecordIds, setUserRecordIds] = useState<{ userId: number; userGuid: string }>({
+        userId: 0,
+        userGuid: ''
+    });
 
     const { control, reset, handleSubmit, formState } = useForm<FormType>({
         defaultValues,
@@ -178,17 +182,87 @@ function AccountTab() {
     });
 
     const { isValid, dirtyFields, errors } = formState;
-
-    // Static data for non-input field
     const accountCreationDate = '2024/05/15'; 
+// For testing, toggle this variable to verify dynamic data loading per account:
+useEffect(() => {
+        if (status === 'loading') return;
 
-    /**
-     * Form Submit Update
-     */
+        async function fetchAccountSettings() {
+            try {
+                setIsLoadingData(true);
+
+                const token = session?.accessToken;
+                const backendUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5275';
+
+                const headers: HeadersInit = {
+                    'Content-Type': 'application/json',
+                };
+
+                if (token) {
+                    headers['Authorization'] = `Bearer ${token}`;
+                }
+
+                const response = await fetch(`${backendUrl}/api/GeneralSettings/overview`, {
+                    method: 'GET',
+                    headers,
+                });
+
+                if (response.ok) {
+                    const data = await response.json();
+
+                    setRawApiResponse(JSON.stringify(data, null, 2));
+
+                    setUserRecordIds({
+                        userId: data.userId ?? data.UserId ?? 0,
+                        userGuid: data.userGuid ?? data.UserGuid ?? ''
+                    });
+
+                    reset({
+                        name: data.name || data.Name || '',
+                        username: data.username || data.Username || '',
+                        title: data.title || data.Title || '',
+                        company: data.company || data.Company || '',
+                        about: data.notes || data.Notes || '',
+                        email: data.email || data.Email || '',
+                        phone: data.phoneNumber || data.PhoneNumber || '',
+                        country: data.country || data.Country || '',
+                        language: data.language || data.Language || '',
+                        primaryUse: data.primaryUse || data.PrimaryUse || '',
+                        industry: data.industry || data.Industry || '',
+                    });
+                } else {
+                    const errorText = await response.text();
+                    setRawApiResponse(`API Error ${response.status}: ${errorText}`);
+                }
+            } catch (error: any) {
+                console.error('Failed to load account overview settings:', error);
+                setRawApiResponse(`Fetch Exception: ${error?.message}`);
+            } finally {
+                setIsLoadingData(false);
+            }
+        }
+
+        if (session !== undefined) {
+            fetchAccountSettings();
+        }
+    }, [reset, session, status]);
+
     async function onSubmit(formData: FormType) {
         try {
-            console.log('Submitting form data:', formData);
+            const token = session?.accessToken || (session?.user as any)?.accessToken;
+            const backendUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5275';
+            
+            const headers: HeadersInit = {
+                'Content-Type': 'application/json',
+            };
+
+            if (token) {
+                headers['Authorization'] = `Bearer ${token}`;
+            }
+
             const payload = {
+                UserId: userRecordIds.userId,
+                UserGuid: userRecordIds.userGuid || undefined,
                 Name: formData.name,
                 Username: formData.username,
                 Title: formData.title,
@@ -198,18 +272,20 @@ function AccountTab() {
                 PhoneNumber: formData.phone,
                 Country: formData.country,
                 Language: formData.language,
-                // New Fields in Payload
                 PrimaryUse: formData.primaryUse,
                 Industry: formData.industry,
             };
-            const response = await fetch('/api/GeneralSettings', {
+
+            const response = await fetch(`${backendUrl}/api/GeneralSettings`, {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers,
                 body: JSON.stringify(payload)
             });
+
             if (!response.ok) {
                 throw new Error(`HTTP error! Status: ${response.status}`);
             }
+
             const result = await response.json();
             console.log('Submission response:', result);
             setMessage({ type: 'success', text: 'Settings saved successfully! 🎉' });
@@ -219,8 +295,26 @@ function AccountTab() {
         }
     }
 
+    if (isLoadingData) {
+        return (
+            <Box className="flex justify-center items-center p-16 w-full">
+                <CircularProgress />
+            </Box>
+        );
+    }
+
     return (
         <div className="w-full max-w-5xl">
+            {/* 🔍 RAW DEBUG TEST BOX: Shows exactly what the backend returned */}
+            <Paper elevation={3} sx={{ p: 2, mb: 4, backgroundColor: '#1e1e1e', color: '#00ffcc', fontFamily: 'monospace', borderRadius: 2 }}>
+                <Typography variant="subtitle2" sx={{ fontWeight: 'bold', mb: 1, color: '#ffcc00' }}>
+                    🔍 DEBUG: Raw Authenticated Backend Response (UserGuid: {userRecordIds.userGuid || 'None'})
+                </Typography>
+                <pre style={{ margin: 0, whiteSpace: 'pre-wrap', wordBreak: 'break-all', fontSize: '12px' }}>
+                    {rawApiResponse}
+                </pre>
+            </Paper>
+
             {message && (
                 <Alert severity={message.type} className="mb-4">
                     {message.text}
@@ -250,7 +344,6 @@ function AccountTab() {
                             </Typography>
                         </Box>
                     </div>
-                    {/* Empty space/offset for grid alignment */}
                     <div className="sm:col-span-2" />
                 </div>
                 
@@ -316,7 +409,6 @@ function AccountTab() {
                         />
                     </div>
                     
-                    {/* Existing TextFields follow here, starting with Name */}
                     <div className="sm:col-span-4">
                         <Controller
                             control={control}
@@ -563,26 +655,26 @@ function AccountTab() {
                     </div>
                 </div>
                 <Divider sx={{ my: 4, mt: 6 }} className="border-t" />
-                                <div className="flex items-center justify-end gap-4">
-                                    <Button
-                                        variant="outlined"
-                                        disabled={_.isEmpty(dirtyFields)}
-                                        onClick={() => reset(defaultValues)}
-                                    >
-                                        Cancel
-                                    </Button>
-                                    <Button
-                                        variant="contained"
-                                        color="secondary"
-                                        disabled={_.isEmpty(dirtyFields) || !isValid}
-                                        type="submit"
-                                    >
-                                        Save
-                                    </Button>
-                                </div>
-                            </form>
-                        </div>
-                    );
-                }
+                <div className="flex items-center justify-end gap-4">
+                    <Button
+                        variant="outlined"
+                        disabled={_.isEmpty(dirtyFields)}
+                        onClick={() => reset(defaultValues)}
+                    >
+                        Cancel
+                    </Button>
+                    <Button
+                        variant="contained"
+                        color="secondary"
+                        disabled={_.isEmpty(dirtyFields) || !isValid}
+                        type="submit"
+                    >
+                        Save
+                    </Button>
+                </div>
+            </form>
+        </div>
+    );
+}
 
-                export default AccountTab;
+export default AccountTab;

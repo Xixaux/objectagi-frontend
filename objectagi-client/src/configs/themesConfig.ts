@@ -60,8 +60,8 @@ const defaultDarkTheme = {
     mode: 'dark' as const,
     divider: 'rgba(79,79,79,0.5)',
     text: {
-      primary: '#E0E0E0',
-      secondary: '#B0BEC5',
+      primary: '#1f1f1f',
+      secondary: '#3A3A3A',
     },
     common: {
       black: '#000000',

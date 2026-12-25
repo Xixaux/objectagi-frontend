@@ -37,9 +37,19 @@ function ForgotPasswordPage() {
     setIsLoading(true);
 
     try {
-      // TODO: Wire up to your backend password reset endpoint
-      await new Promise((resolve) => setTimeout(resolve, 1000));
-      setSuccessMessage('If an account exists with this email, you will receive password reset instructions shortly.');
+      const response = await fetch('/api/auth/forgot-password', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email }),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.message || 'Failed to send reset link.');
+      }
+
+      setSuccessMessage(data.message || 'If an account exists with this email, you will receive password reset instructions shortly.');
     } catch (err: any) {
       setError(err.message || 'Failed to send reset link. Please try again.');
     } finally {
@@ -190,11 +200,11 @@ function ForgotPasswordPage() {
                 ))}
               </AvatarGroup>
             </div>
-            
+             
             <Typography className="text-xl font-light leading-relaxed text-white tracking-tight antialiased">
               Recover access to your ObjectAGI workspace.
             </Typography>
-            
+             
             <div className="mt-8 inline-flex items-center rounded-full bg-blue-500/10 px-5 py-1.5 border-none">
               <Typography className="text-xs font-black uppercase tracking-widest text-blue-400 antialiased">
                 Secure Account Recovery

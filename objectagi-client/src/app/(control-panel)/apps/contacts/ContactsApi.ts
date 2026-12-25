@@ -98,22 +98,14 @@ export const contactsApi = createApi({
         getContactsCountries: builder.query<Country[], void>({
             query: () => '/countries',
             transformResponse: (response: Country[]) => {
-                console.log('Countries fetched:', response);
-                if (!Array.isArray(response)) {
-                    console.warn('Countries response is not an array:', response);
-                    return [];
-                }
+                if (!Array.isArray(response)) return [];
                 return response;
             },
         }),
         getContactsTags: builder.query<Tag[], void>({
             query: () => '/tags',
             transformResponse: (response: Tag[]) => {
-                console.log('Tags fetched:', response);
-                if (!Array.isArray(response)) {
-                    console.warn('Tags response is not an array:', response);
-                    return [];
-                }
+                if (!Array.isArray(response)) return [];
                 return response;
             },
         }),
@@ -127,7 +119,7 @@ export const {
     useGetContactsTagsQuery,
 } = contactsApi;
 
-// Plain fetch functions for ContactsApp.tsx and ContactsHeader.tsx
+// Reverted to the original stable plain fetch function
 export async function fetchContactsList(): Promise<Contact[]> {
     console.log('Starting fetchContactsList');
     try {
@@ -153,47 +145,27 @@ export async function fetchContactsList(): Promise<Contact[]> {
 }
 
 export async function fetchCountries(): Promise<Country[]> {
-    console.log('Fetching countries from API');
     try {
         const response = await fetch('/api/MessengerContacts/countries', {
             headers: { 'Content-Type': 'application/json' },
         });
-        console.log('Countries response status:', response.status);
-        if (!response.ok) {
-            throw new Error(`HTTP error! Status: ${response.status}`);
-        }
+        if (!response.ok) return [];
         const data = await response.json();
-        console.log('Countries fetched:', data);
-        if (!Array.isArray(data)) {
-            console.warn('Countries response is not an array:', data);
-            return [];
-        }
-        return data;
-    } catch (error) {
-        console.error('Fetch countries error:', error);
+        return Array.isArray(data) ? data : [];
+    } catch {
         return [];
     }
 }
 
 export async function fetchTags(): Promise<Tag[]> {
-    console.log('Fetching tags from API');
     try {
         const response = await fetch('/api/MessengerContacts/tags', {
             headers: { 'Content-Type': 'application/json' },
         });
-        console.log('Tags response status:', response.status);
-        if (!response.ok) {
-            throw new Error(`HTTP error! Status: ${response.status}`);
-        }
+        if (!response.ok) return [];
         const data = await response.json();
-        console.log('Tags fetched:', data);
-        if (!Array.isArray(data)) {
-            console.warn('Tags response is not an array:', data);
-            return [];
-        }
-        return data;
-    } catch (error) {
-        console.error('Fetch tags error:', error);
+        return Array.isArray(data) ? data : [];
+    } catch {
         return [];
     }
 }
@@ -202,24 +174,16 @@ export const selectSearchText = (state: any) => state?.contactsApp?.searchText |
 
 export const selectFilteredContactList = (contacts: Contact[]) =>
     createSelector([selectSearchText], (searchText) => {
-        console.log('Filtering contacts with searchText:', searchText);
-        if (!Array.isArray(contacts)) {
-            console.warn('Contacts is not an array:', contacts);
-            return [];
-        }
-        if (searchText.length === 0) {
-            return contacts;
-        }
-        return ObjectAGIUtils.filterArrayByString<Contact>(contacts, searchText);
+        const safeSearch = typeof searchText === 'string' ? searchText : '';
+        console.log('Filtering contacts with searchText:', safeSearch);
+        if (!Array.isArray(contacts)) return [];
+        if (safeSearch.length === 0) return contacts;
+        return ObjectAGIUtils.filterArrayByString<Contact>(contacts, safeSearch);
     });
 
 export const selectGroupedFilteredContacts = (contacts: Contact[]) =>
     createSelector([selectFilteredContactList(contacts)], (filteredContacts) => {
-        console.log('Grouping filtered contacts:', { count: filteredContacts.length, data: filteredContacts });
-        if (!Array.isArray(filteredContacts)) {
-            console.warn('Filtered contacts is not an array:', filteredContacts);
-            return {};
-        }
+        if (!Array.isArray(filteredContacts)) return {};
         const sortedContacts = [...filteredContacts].sort((a, b) =>
             a?.name?.localeCompare(b.name, 'es', { sensitivity: 'base' })
         );

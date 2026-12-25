@@ -1,0 +1,12 @@
+﻿{
+  "patterns": [
+    {
+      "trigger": [ "what", "are", "you", "doing" ],
+      "response": "You are asking what I am doing"
+    },
+    {
+      "trigger": [ "i", "love", "the", "beach" ],
+      "response": "You love the beach"
+    }
+  ]
+}

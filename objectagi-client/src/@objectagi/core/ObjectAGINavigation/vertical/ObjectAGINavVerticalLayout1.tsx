@@ -7,6 +7,9 @@ import { ObjectAGINavItemType } from '../types/ObjectAGINavItemType';
 
 const StyledList = styled(List)(({ theme }) => ({
     '& .objectagi-list-item': {
+        paddingLeft: '12px !important',
+        paddingRight: '12px !important',
+        marginLeft: '0 !important',
         '&:hover': {
             backgroundColor: 'rgba(0,0,0,.04)',
             ...theme.applyStyles('dark', {
@@ -26,6 +29,17 @@ const StyledList = styled(List)(({ theme }) => ({
                 color: 'var(--text-primary)'
             })
         }
+    },
+    // Keep group section headers ("DASHBOARD", "ADMINISTRATION") aligned with the menu items
+    '& .objectagi-list-subheader, & .MuiListSubheader-root': {
+        paddingLeft: '12px !important',
+        paddingRight: '12px !important',
+        marginLeft: '0 !important'
+    },
+    // Prevent nested dropdown lists or collapse wrappers from adding extra left indentation
+    '& .MuiCollapse-root .MuiList-root': {
+        paddingLeft: '0 !important',
+        marginLeft: '0 !important'
     },
     '& .objectagi-list-item-text': {
         margin: 0
@@ -54,10 +68,10 @@ const StyledList = styled(List)(({ theme }) => ({
 }));
 
 /**
- * ObjectAGINavVerticalLayout1
- * This component is used to render vertical navigations using
- * the Material-UI List component. It accepts the ObjectAGINavigationProps props
- * and renders the ObjectAGINavItem components accordingly
+- ObjectAGINavVerticalLayout1
+- This component is used to render vertical navigations using
+- the Material-UI List component. It accepts the ObjectAGINavigationProps props
+- and renders the ObjectAGINavItem components accordingly
  */
 function ObjectAGINavVerticalLayout1(props: ObjectAGINavigationProps) {
     const { navigation, active, dense, className, onItemClick, checkPermission } = props;

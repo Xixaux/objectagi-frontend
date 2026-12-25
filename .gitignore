@@ -64,3 +64,10 @@ amplifytools.xcconfig
 
 # Local Netlify folder
 .netlify
+.vs/
+*.slnLaunch.user
+.env
+objectagi-client/.env
+**/bin/
+**/obj/
+objectagi-server/**/appsettings.Development.json

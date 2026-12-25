@@ -33,7 +33,7 @@ export default function NotificationPanel() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  // 1. Fetch data from your ASP.NET Web API (Port 5275)
+  // Fetch universal server status notifications from your ASP.NET Web API
   const fetchNotifications = async () => {
     try {
       setLoading(true);
@@ -62,26 +62,9 @@ export default function NotificationPanel() {
     }
   }, [state]);
 
-  // 2. Handle Dismiss (Delete from DB)
-  const handleDismiss = async (id: string) => {
-    try {
-      const response = await fetch(`/api/UI_Notifications/${id}`, {
-        method: 'DELETE',
-      });
-      if (response.ok) {
-        // Refresh local state after successful delete
-        setNotifications((prev) => prev.filter((n) => n.notificationId !== id));
-      }
-    } catch (err) {
-      console.error('Failed to dismiss notification:', err);
-    }
-  };
-
-  const handleDismissAll = async () => {
-    // Basic loop for dismiss all functionality
-    for (const n of notifications) {
-      await handleDismiss(n.notificationId);
-    }
+  // Frontend-only dismiss: removes card from view without touching the backend/DB
+  const handleDismiss = (id: string) => {
+    setNotifications((prev) => prev.filter((n) => n.notificationId !== id));
   };
 
   return (
@@ -105,15 +88,6 @@ export default function NotificationPanel() {
           <Typography className="text-4xl font-semibold leading-none">
             Activity
           </Typography>
-          {notifications.length > 0 && (
-            <Typography
-              className="cursor-pointer text-md underline"
-              color="secondary"
-              onClick={handleDismissAll}
-            >
-              dismiss all
-            </Typography>
-          )}
         </div>
 
         {loading ? (
@@ -132,10 +106,12 @@ export default function NotificationPanel() {
                 className="mb-4"
                 item={{
                   id: item.notificationId,
-                  title: item.eHumanFullName, // Mapped from your DB column
-                  description: item.eHumanAction, // Mapped from your DB column
-                  time: item.initiateDate,
-                  status: item.status
+                  title: item.title,         // Mapped from DB column "Title"
+                  description: item.message, // Mapped from DB column "Message"
+                  category: item.category,   // Mapped from DB column "Category"
+                  author: item.author,       // Mapped from DB column "Author"
+                  time: item.initiateDate,   // Mapped from DB column "InitiateDate"
+                  status: item.status        // Mapped from DB column "Status"
                 }}
                 onClose={() => handleDismiss(item.notificationId)}
               />
@@ -144,7 +120,7 @@ export default function NotificationPanel() {
         ) : (
           <div className="flex flex-1 items-center justify-center p-4">
             <Typography className="text-center text-xl" color="text.secondary">
-              No recent actions.
+              No recent notifications.
             </Typography>
           </div>
         )}

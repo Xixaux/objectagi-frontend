@@ -1,0 +1,27 @@
+{
+  "id": "Ring_01",
+  "archetype": "Ring",
+  "bounds": {
+    "min": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "max": {
+      "x": 17,
+      "y": 14,
+      "z": 11
+    }
+  },
+  "matter": [
+    {
+      "material": "Ruby",
+      "region": "PrimaryVolume",
+      "density": 4.0
+    }
+  ],
+  "semantics": {
+    "category": "Jewelry",
+    "state": "Solid"
+  }
+}

@@ -1,0 +1,9 @@
+@FrontEndObjectAGI.Server_HostAddress = http://localhost:5275
+
+GET {{FrontEndObjectAGI.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+###
+
+GET {{FrontEndObjectAGI.Server_HostAddress}}/submit/
+Accept: application/json
+###

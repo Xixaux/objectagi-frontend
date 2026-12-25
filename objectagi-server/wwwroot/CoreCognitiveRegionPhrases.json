@@ -1,0 +1,1877 @@
+[
+  {
+    "BaselinePhraseID": 1,
+    "TextString": "when you meet someone you say hello",
+    "CognitiveRegionID": -265820915
+  },
+  {
+    "BaselinePhraseID": 2,
+    "TextString": "what do you mean by that",
+    "CognitiveRegionID": -2109170301
+  },
+  {
+    "BaselinePhraseID": 3,
+    "TextString": "I do not care",
+    "CognitiveRegionID": -2100025007
+  },
+  {
+    "BaselinePhraseID": 4,
+    "TextString": "That does not make sense",
+    "CognitiveRegionID": 1518987819
+  },
+  {
+    "BaselinePhraseID": 5,
+    "TextString": "Do you wanto go",
+    "CognitiveRegionID": 723746965
+  },
+  {
+    "BaselinePhraseID": 6,
+    "TextString": "Who is he",
+    "CognitiveRegionID": 967310186
+  },
+  {
+    "BaselinePhraseID": 7,
+    "TextString": "Who is she",
+    "CognitiveRegionID": -157092263
+  },
+  {
+    "BaselinePhraseID": 8,
+    "TextString": "what are you talking about",
+    "CognitiveRegionID": -1756646500
+  },
+  {
+    "BaselinePhraseID": 9,
+    "TextString": "I know that",
+    "CognitiveRegionID": 294880795
+  },
+  {
+    "BaselinePhraseID": 10,
+    "TextString": "I love you",
+    "CognitiveRegionID": 1420277013
+  },
+  {
+    "BaselinePhraseID": 11,
+    "TextString": "Leave me alone",
+    "CognitiveRegionID": 1336700449
+  },
+  {
+    "BaselinePhraseID": 12,
+    "TextString": "I do not understand",
+    "CognitiveRegionID": -1543352046
+  },
+  {
+    "BaselinePhraseID": 13,
+    "TextString": "Can you explain that",
+    "CognitiveRegionID": -1324676139
+  },
+  {
+    "BaselinePhraseID": 14,
+    "TextString": "why",
+    "CognitiveRegionID": -1737306237
+  },
+  {
+    "BaselinePhraseID": 15,
+    "TextString": "I didnt expect that",
+    "CognitiveRegionID": 1052506736
+  },
+  {
+    "BaselinePhraseID": 16,
+    "TextString": "You were right",
+    "CognitiveRegionID": -370734641
+  },
+  {
+    "BaselinePhraseID": 17,
+    "TextString": "I was wrong",
+    "CognitiveRegionID": -1036399121
+  },
+  {
+    "BaselinePhraseID": 18,
+    "TextString": "Hello",
+    "CognitiveRegionID": 574672211
+  },
+  {
+    "BaselinePhraseID": 19,
+    "TextString": "Run away",
+    "CognitiveRegionID": 1417627461
+  },
+  {
+    "BaselinePhraseID": 20,
+    "TextString": "I do not want to",
+    "CognitiveRegionID": -973908182
+  },
+  {
+    "BaselinePhraseID": 21,
+    "TextString": "How did you do that",
+    "CognitiveRegionID": -1534163154
+  },
+  {
+    "BaselinePhraseID": 22,
+    "TextString": "I agree",
+    "CognitiveRegionID": -1894798509
+  },
+  {
+    "BaselinePhraseID": 23,
+    "TextString": "I disagree",
+    "CognitiveRegionID": 148648088
+  },
+  {
+    "BaselinePhraseID": 24,
+    "TextString": "I think so",
+    "CognitiveRegionID": -1896371835
+  },
+  {
+    "BaselinePhraseID": 25,
+    "TextString": "I do not think so",
+    "CognitiveRegionID": 1384341902
+  },
+  {
+    "BaselinePhraseID": 26,
+    "TextString": "I am not sure",
+    "CognitiveRegionID": 61536611
+  },
+  {
+    "BaselinePhraseID": 27,
+    "TextString": "I am certain",
+    "CognitiveRegionID": 307569337
+  },
+  {
+    "BaselinePhraseID": 28,
+    "TextString": "I believe you",
+    "CognitiveRegionID": 1914110769
+  },
+  {
+    "BaselinePhraseID": 29,
+    "TextString": "I do not believe you",
+    "CognitiveRegionID": 902190680
+  },
+  {
+    "BaselinePhraseID": 30,
+    "TextString": "I remember that",
+    "CognitiveRegionID": 2082346720
+  },
+  {
+    "BaselinePhraseID": 31,
+    "TextString": "I forgot",
+    "CognitiveRegionID": 307659599
+  },
+  {
+    "BaselinePhraseID": 32,
+    "TextString": "I understand now",
+    "CognitiveRegionID": -782739360
+  },
+  {
+    "BaselinePhraseID": 33,
+    "TextString": "I see",
+    "CognitiveRegionID": 184743802
+  },
+  {
+    "BaselinePhraseID": 34,
+    "TextString": "I see what you mean",
+    "CognitiveRegionID": -246074352
+  },
+  {
+    "BaselinePhraseID": 35,
+    "TextString": "That sounds right",
+    "CognitiveRegionID": 1025398290
+  },
+  {
+    "BaselinePhraseID": 36,
+    "TextString": "That sounds wrong",
+    "CognitiveRegionID": -874517432
+  },
+  {
+    "BaselinePhraseID": 37,
+    "TextString": "That could be true",
+    "CognitiveRegionID": -1894712539
+  },
+  {
+    "BaselinePhraseID": 38,
+    "TextString": "That Can not be true",
+    "CognitiveRegionID": -1857291964
+  },
+  {
+    "BaselinePhraseID": 39,
+    "TextString": "It is possible",
+    "CognitiveRegionID": 1789369733
+  },
+  {
+    "BaselinePhraseID": 40,
+    "TextString": "It is impossible",
+    "CognitiveRegionID": 614777206
+  },
+  {
+    "BaselinePhraseID": 41,
+    "TextString": "I doubt it",
+    "CognitiveRegionID": 1185756643
+  },
+  {
+    "BaselinePhraseID": 42,
+    "TextString": "I suppose so",
+    "CognitiveRegionID": 2068744758
+  },
+  {
+    "BaselinePhraseID": 43,
+    "TextString": "I guess not",
+    "CognitiveRegionID": 264956009
+  },
+  {
+    "BaselinePhraseID": 44,
+    "TextString": "Maybe",
+    "CognitiveRegionID": 1917904595
+  },
+  {
+    "BaselinePhraseID": 45,
+    "TextString": "Probably",
+    "CognitiveRegionID": -282048576
+  },
+  {
+    "BaselinePhraseID": 46,
+    "TextString": "Definitely",
+    "CognitiveRegionID": 379836231
+  },
+  {
+    "BaselinePhraseID": 47,
+    "TextString": "Of course",
+    "CognitiveRegionID": -1936791511
+  },
+  {
+    "BaselinePhraseID": 48,
+    "TextString": "Absolutely",
+    "CognitiveRegionID": -1644350693
+  },
+  {
+    "BaselinePhraseID": 49,
+    "TextString": "Not necessarily",
+    "CognitiveRegionID": 1967156028
+  },
+  {
+    "BaselinePhraseID": 50,
+    "TextString": "It depends",
+    "CognitiveRegionID": -128502329
+  },
+  {
+    "BaselinePhraseID": 51,
+    "TextString": "That is exactly right",
+    "CognitiveRegionID": -1304784498
+  },
+  {
+    "BaselinePhraseID": 52,
+    "TextString": "What happened",
+    "CognitiveRegionID": -1147124489
+  },
+  {
+    "BaselinePhraseID": 53,
+    "TextString": "What is happening",
+    "CognitiveRegionID": -354173841
+  },
+  {
+    "BaselinePhraseID": 54,
+    "TextString": "What will happen",
+    "CognitiveRegionID": 1044984043
+  },
+  {
+    "BaselinePhraseID": 55,
+    "TextString": "What should I do",
+    "CognitiveRegionID": -1360508764
+  },
+  {
+    "BaselinePhraseID": 56,
+    "TextString": "What can I do",
+    "CognitiveRegionID": -1902525840
+  },
+  {
+    "BaselinePhraseID": 57,
+    "TextString": "What does that mean",
+    "CognitiveRegionID": -1939465194
+  },
+  {
+    "BaselinePhraseID": 58,
+    "TextString": "What is this",
+    "CognitiveRegionID": 1782138284
+  },
+  {
+    "BaselinePhraseID": 59,
+    "TextString": "What is that",
+    "CognitiveRegionID": -1637152391
+  },
+  {
+    "BaselinePhraseID": 60,
+    "TextString": "What are you doing",
+    "CognitiveRegionID": -1363496175
+  },
+  {
+    "BaselinePhraseID": 61,
+    "TextString": "What do you want",
+    "CognitiveRegionID": -1103155014
+  },
+  {
+    "BaselinePhraseID": 62,
+    "TextString": "What do you need",
+    "CognitiveRegionID": 1432146387
+  },
+  {
+    "BaselinePhraseID": 63,
+    "TextString": "What happened next",
+    "CognitiveRegionID": 1715634893
+  },
+  {
+    "BaselinePhraseID": 64,
+    "TextString": "What comes next",
+    "CognitiveRegionID": -941129311
+  },
+  {
+    "BaselinePhraseID": 65,
+    "TextString": "What changed",
+    "CognitiveRegionID": -1544389479
+  },
+  {
+    "BaselinePhraseID": 66,
+    "TextString": "What went wrong",
+    "CognitiveRegionID": -237636555
+  },
+  {
+    "BaselinePhraseID": 67,
+    "TextString": "What went right",
+    "CognitiveRegionID": 626031255
+  },
+  {
+    "BaselinePhraseID": 68,
+    "TextString": "What is different",
+    "CognitiveRegionID": -908813529
+  },
+  {
+    "BaselinePhraseID": 69,
+    "TextString": "What is the point",
+    "CognitiveRegionID": -816793432
+  },
+  {
+    "BaselinePhraseID": 70,
+    "TextString": "What makes you think that",
+    "CognitiveRegionID": -2046961821
+  },
+  {
+    "BaselinePhraseID": 71,
+    "TextString": "What are you trying to say",
+    "CognitiveRegionID": 1274063175
+  },
+  {
+    "BaselinePhraseID": 72,
+    "TextString": "Who are you",
+    "CognitiveRegionID": 607493829
+  },
+  {
+    "BaselinePhraseID": 73,
+    "TextString": "Who did that",
+    "CognitiveRegionID": -1618970082
+  },
+  {
+    "BaselinePhraseID": 74,
+    "TextString": "Who knows",
+    "CognitiveRegionID": -681598923
+  },
+  {
+    "BaselinePhraseID": 75,
+    "TextString": "Who cares",
+    "CognitiveRegionID": 1613491060
+  },
+  {
+    "BaselinePhraseID": 76,
+    "TextString": "Who said that",
+    "CognitiveRegionID": 234961752
+  },
+  {
+    "BaselinePhraseID": 77,
+    "TextString": "Who told you",
+    "CognitiveRegionID": -1601663727
+  },
+  {
+    "BaselinePhraseID": 78,
+    "TextString": "Who wants to know",
+    "CognitiveRegionID": -206069723
+  },
+  {
+    "BaselinePhraseID": 79,
+    "TextString": "Which one",
+    "CognitiveRegionID": -1610349803
+  },
+  {
+    "BaselinePhraseID": 80,
+    "TextString": "Which is better",
+    "CognitiveRegionID": -1186103579
+  },
+  {
+    "BaselinePhraseID": 81,
+    "TextString": "Which do you prefer",
+    "CognitiveRegionID": 1067129849
+  },
+  {
+    "BaselinePhraseID": 82,
+    "TextString": "Where are you",
+    "CognitiveRegionID": 1561263623
+  },
+  {
+    "BaselinePhraseID": 83,
+    "TextString": "Where did you go",
+    "CognitiveRegionID": 1177135793
+  },
+  {
+    "BaselinePhraseID": 84,
+    "TextString": "Where should I go",
+    "CognitiveRegionID": -1659818667
+  },
+  {
+    "BaselinePhraseID": 85,
+    "TextString": "Where does it belong",
+    "CognitiveRegionID": -759610507
+  },
+  {
+    "BaselinePhraseID": 86,
+    "TextString": "Where did that come from",
+    "CognitiveRegionID": -139045306
+  },
+  {
+    "BaselinePhraseID": 87,
+    "TextString": "Where is everyone",
+    "CognitiveRegionID": -909932348
+  },
+  {
+    "BaselinePhraseID": 88,
+    "TextString": "Where do we begin",
+    "CognitiveRegionID": 833496177
+  },
+  {
+    "BaselinePhraseID": 89,
+    "TextString": "Where does this end",
+    "CognitiveRegionID": 1862616753
+  },
+  {
+    "BaselinePhraseID": 90,
+    "TextString": "Where are we going",
+    "CognitiveRegionID": 495783587
+  },
+  {
+    "BaselinePhraseID": 91,
+    "TextString": "Where were we",
+    "CognitiveRegionID": 338719810
+  },
+  {
+    "BaselinePhraseID": 92,
+    "TextString": "When did that happen",
+    "CognitiveRegionID": -439735464
+  },
+  {
+    "BaselinePhraseID": 93,
+    "TextString": "When will it happen",
+    "CognitiveRegionID": 1112803291
+  },
+  {
+    "BaselinePhraseID": 94,
+    "TextString": "When should we leave",
+    "CognitiveRegionID": 1999337463
+  },
+  {
+    "BaselinePhraseID": 95,
+    "TextString": "When does it start",
+    "CognitiveRegionID": -1425550522
+  },
+  {
+    "BaselinePhraseID": 96,
+    "TextString": "When does it end",
+    "CognitiveRegionID": 236560465
+  },
+  {
+    "BaselinePhraseID": 97,
+    "TextString": "When are you coming",
+    "CognitiveRegionID": 228964501
+  },
+  {
+    "BaselinePhraseID": 98,
+    "TextString": "When was the last time",
+    "CognitiveRegionID": 2030982950
+  },
+  {
+    "BaselinePhraseID": 99,
+    "TextString": "When will I know",
+    "CognitiveRegionID": 444703940
+  },
+  {
+    "BaselinePhraseID": 100,
+    "TextString": "When did you find out",
+    "CognitiveRegionID": 2113858254
+  },
+  {
+    "BaselinePhraseID": 101,
+    "TextString": "When should I expect it",
+    "CognitiveRegionID": 1304202859
+  },
+  {
+    "BaselinePhraseID": 102,
+    "TextString": "Why not",
+    "CognitiveRegionID": 979608408
+  },
+  {
+    "BaselinePhraseID": 103,
+    "TextString": "Why would you do that",
+    "CognitiveRegionID": 303076921
+  },
+  {
+    "BaselinePhraseID": 104,
+    "TextString": "Why did that happen",
+    "CognitiveRegionID": 449272306
+  },
+  {
+    "BaselinePhraseID": 105,
+    "TextString": "Why does it matter",
+    "CognitiveRegionID": 1056224566
+  },
+  {
+    "BaselinePhraseID": 106,
+    "TextString": "Why should I care",
+    "CognitiveRegionID": -652227729
+  },
+  {
+    "BaselinePhraseID": 107,
+    "TextString": "Why are you asking",
+    "CognitiveRegionID": 642953029
+  },
+  {
+    "BaselinePhraseID": 108,
+    "TextString": "Why are you here",
+    "CognitiveRegionID": 1144139511
+  },
+  {
+    "BaselinePhraseID": 109,
+    "TextString": "Why are you leaving",
+    "CognitiveRegionID": -619580221
+  },
+  {
+    "BaselinePhraseID": 110,
+    "TextString": "Why is that important",
+    "CognitiveRegionID": 407720922
+  },
+  {
+    "BaselinePhraseID": 111,
+    "TextString": "Why did not you tell me",
+    "CognitiveRegionID": -1785266664
+  },
+  {
+    "BaselinePhraseID": 112,
+    "TextString": "How are you",
+    "CognitiveRegionID": 173738140
+  },
+  {
+    "BaselinePhraseID": 113,
+    "TextString": "How does it work",
+    "CognitiveRegionID": 390022899
+  },
+  {
+    "BaselinePhraseID": 114,
+    "TextString": "How does that happen",
+    "CognitiveRegionID": -355006443
+  },
+  {
+    "BaselinePhraseID": 115,
+    "TextString": "How should I know",
+    "CognitiveRegionID": -563310513
+  },
+  {
+    "BaselinePhraseID": 116,
+    "TextString": "How can I help",
+    "CognitiveRegionID": 489430259
+  },
+  {
+    "BaselinePhraseID": 117,
+    "TextString": "How can you tell",
+    "CognitiveRegionID": -1062282777
+  },
+  {
+    "BaselinePhraseID": 118,
+    "TextString": "How long will it take",
+    "CognitiveRegionID": -802024447
+  },
+  {
+    "BaselinePhraseID": 119,
+    "TextString": "How much is enough",
+    "CognitiveRegionID": 384849095
+  },
+  {
+    "BaselinePhraseID": 120,
+    "TextString": "How far is it",
+    "CognitiveRegionID": 201608478
+  },
+  {
+    "BaselinePhraseID": 121,
+    "TextString": "How often does that happen",
+    "CognitiveRegionID": 2090827277
+  },
+  {
+    "BaselinePhraseID": 122,
+    "TextString": "How certain are you",
+    "CognitiveRegionID": 1830942270
+  },
+  {
+    "BaselinePhraseID": 123,
+    "TextString": "How do you know",
+    "CognitiveRegionID": -1481784828
+  },
+  {
+    "BaselinePhraseID": 124,
+    "TextString": "How did you find out",
+    "CognitiveRegionID": 5661407
+  },
+  {
+    "BaselinePhraseID": 125,
+    "TextString": "How should I respond",
+    "CognitiveRegionID": 1317762208
+  },
+  {
+    "BaselinePhraseID": 126,
+    "TextString": "How can that be",
+    "CognitiveRegionID": -165524060
+  },
+  {
+    "BaselinePhraseID": 127,
+    "TextString": "How is that possible",
+    "CognitiveRegionID": -415519973
+  },
+  {
+    "BaselinePhraseID": 128,
+    "TextString": "I want to know",
+    "CognitiveRegionID": -212425175
+  },
+  {
+    "BaselinePhraseID": 129,
+    "TextString": "I need to know",
+    "CognitiveRegionID": -1496529750
+  },
+  {
+    "BaselinePhraseID": 130,
+    "TextString": "I want to understand",
+    "CognitiveRegionID": -1416538267
+  },
+  {
+    "BaselinePhraseID": 131,
+    "TextString": "I need help",
+    "CognitiveRegionID": -850377319
+  },
+  {
+    "BaselinePhraseID": 132,
+    "TextString": "I need more time",
+    "CognitiveRegionID": -270239891
+  },
+  {
+    "BaselinePhraseID": 133,
+    "TextString": "I need a moment",
+    "CognitiveRegionID": -1945374611
+  },
+  {
+    "BaselinePhraseID": 134,
+    "TextString": "I want to try",
+    "CognitiveRegionID": -1694625697
+  },
+  {
+    "BaselinePhraseID": 135,
+    "TextString": "I want to leave",
+    "CognitiveRegionID": -1788244780
+  },
+  {
+    "BaselinePhraseID": 136,
+    "TextString": "I want to stay",
+    "CognitiveRegionID": 1164433898
+  },
+  {
+    "BaselinePhraseID": 137,
+    "TextString": "I want to stop",
+    "CognitiveRegionID": 1959118346
+  },
+  {
+    "BaselinePhraseID": 138,
+    "TextString": "I want to continue",
+    "CognitiveRegionID": 2031549614
+  },
+  {
+    "BaselinePhraseID": 139,
+    "TextString": "I changed my mind",
+    "CognitiveRegionID": 57508475
+  },
+  {
+    "BaselinePhraseID": 140,
+    "TextString": "I made a mistake",
+    "CognitiveRegionID": -224995586
+  },
+  {
+    "BaselinePhraseID": 141,
+    "TextString": "I made a decision",
+    "CognitiveRegionID": 2015669536
+  },
+  {
+    "BaselinePhraseID": 142,
+    "TextString": "I have an idea",
+    "CognitiveRegionID": 416335280
+  },
+  {
+    "BaselinePhraseID": 143,
+    "TextString": "I have a question",
+    "CognitiveRegionID": 1911594803
+  },
+  {
+    "BaselinePhraseID": 144,
+    "TextString": "I have no idea",
+    "CognitiveRegionID": -1841698794
+  },
+  {
+    "BaselinePhraseID": 145,
+    "TextString": "I have no choice",
+    "CognitiveRegionID": 58925941
+  },
+  {
+    "BaselinePhraseID": 146,
+    "TextString": "I have enough",
+    "CognitiveRegionID": 200247058
+  },
+  {
+    "BaselinePhraseID": 147,
+    "TextString": "I do not have enough",
+    "CognitiveRegionID": 1860659619
+  },
+  {
+    "BaselinePhraseID": 148,
+    "TextString": "I Can not remember",
+    "CognitiveRegionID": 1018816682
+  },
+  {
+    "BaselinePhraseID": 149,
+    "TextString": "I Can not decide",
+    "CognitiveRegionID": 1098854585
+  },
+  {
+    "BaselinePhraseID": 150,
+    "TextString": "I Can not tell",
+    "CognitiveRegionID": 1918185810
+  },
+  {
+    "BaselinePhraseID": 151,
+    "TextString": "I Can not believe it",
+    "CognitiveRegionID": -1801324176
+  },
+  {
+    "BaselinePhraseID": 152,
+    "TextString": "I Can not help it",
+    "CognitiveRegionID": -1270271994
+  },
+  {
+    "BaselinePhraseID": 153,
+    "TextString": "I can do that",
+    "CognitiveRegionID": 173021646
+  },
+  {
+    "BaselinePhraseID": 154,
+    "TextString": "I can handle it",
+    "CognitiveRegionID": -790978791
+  },
+  {
+    "BaselinePhraseID": 155,
+    "TextString": "I can wait",
+    "CognitiveRegionID": 998411198
+  },
+  {
+    "BaselinePhraseID": 156,
+    "TextString": "I can try",
+    "CognitiveRegionID": -452782333
+  },
+  {
+    "BaselinePhraseID": 157,
+    "TextString": "I can explain",
+    "CognitiveRegionID": 1444409939
+  },
+  {
+    "BaselinePhraseID": 158,
+    "TextString": "Please help me",
+    "CognitiveRegionID": 852257706
+  },
+  {
+    "BaselinePhraseID": 159,
+    "TextString": "Please stop",
+    "CognitiveRegionID": -1375824264
+  },
+  {
+    "BaselinePhraseID": 160,
+    "TextString": "Please wait",
+    "CognitiveRegionID": -1991581278
+  },
+  {
+    "BaselinePhraseID": 161,
+    "TextString": "Please listen",
+    "CognitiveRegionID": -751875519
+  },
+  {
+    "BaselinePhraseID": 162,
+    "TextString": "Please come here",
+    "CognitiveRegionID": -1999080909
+  },
+  {
+    "BaselinePhraseID": 163,
+    "TextString": "Please go away",
+    "CognitiveRegionID": 1199623565
+  },
+  {
+    "BaselinePhraseID": 164,
+    "TextString": "Please be careful",
+    "CognitiveRegionID": 694664063
+  },
+  {
+    "BaselinePhraseID": 165,
+    "TextString": "Please do not",
+    "CognitiveRegionID": -1607408019
+  },
+  {
+    "BaselinePhraseID": 166,
+    "TextString": "Please continue",
+    "CognitiveRegionID": 402548830
+  },
+  {
+    "BaselinePhraseID": 167,
+    "TextString": "Please repeat that",
+    "CognitiveRegionID": 1371623056
+  },
+  {
+    "BaselinePhraseID": 168,
+    "TextString": "Please say that again",
+    "CognitiveRegionID": -1091321410
+  },
+  {
+    "BaselinePhraseID": 169,
+    "TextString": "Please tell me",
+    "CognitiveRegionID": -1458620410
+  },
+  {
+    "BaselinePhraseID": 170,
+    "TextString": "Please show me",
+    "CognitiveRegionID": 321279221
+  },
+  {
+    "BaselinePhraseID": 171,
+    "TextString": "Please let me know",
+    "CognitiveRegionID": 951071637
+  },
+  {
+    "BaselinePhraseID": 172,
+    "TextString": "Please give me a chance",
+    "CognitiveRegionID": -1230954360
+  },
+  {
+    "BaselinePhraseID": 173,
+    "TextString": "Please leave",
+    "CognitiveRegionID": 528472875
+  },
+  {
+    "BaselinePhraseID": 174,
+    "TextString": "Please stay",
+    "CognitiveRegionID": -51587195
+  },
+  {
+    "BaselinePhraseID": 175,
+    "TextString": "Please forgive me",
+    "CognitiveRegionID": -1137719178
+  },
+  {
+    "BaselinePhraseID": 176,
+    "TextString": "Please do not worry",
+    "CognitiveRegionID": -56503072
+  },
+  {
+    "BaselinePhraseID": 177,
+    "TextString": "Please understand",
+    "CognitiveRegionID": 261887733
+  },
+  {
+    "BaselinePhraseID": 178,
+    "TextString": "Come here",
+    "CognitiveRegionID": 1197544179
+  },
+  {
+    "BaselinePhraseID": 179,
+    "TextString": "Go away",
+    "CognitiveRegionID": -2006454155
+  },
+  {
+    "BaselinePhraseID": 180,
+    "TextString": "Come back",
+    "CognitiveRegionID": -1322463544
+  },
+  {
+    "BaselinePhraseID": 181,
+    "TextString": "Stay here",
+    "CognitiveRegionID": -1855605082
+  },
+  {
+    "BaselinePhraseID": 182,
+    "TextString": "Wait here",
+    "CognitiveRegionID": 2138002942
+  },
+  {
+    "BaselinePhraseID": 183,
+    "TextString": "Follow me",
+    "CognitiveRegionID": 1927275363
+  },
+  {
+    "BaselinePhraseID": 184,
+    "TextString": "Look at this",
+    "CognitiveRegionID": -1307857249
+  },
+  {
+    "BaselinePhraseID": 185,
+    "TextString": "Look at that",
+    "CognitiveRegionID": -1122003319
+  },
+  {
+    "BaselinePhraseID": 186,
+    "TextString": "Listen to me",
+    "CognitiveRegionID": 784924057
+  },
+  {
+    "BaselinePhraseID": 187,
+    "TextString": "Watch out",
+    "CognitiveRegionID": -616628576
+  },
+  {
+    "BaselinePhraseID": 188,
+    "TextString": "Be careful",
+    "CognitiveRegionID": -1821628049
+  },
+  {
+    "BaselinePhraseID": 189,
+    "TextString": "Be quiet",
+    "CognitiveRegionID": 183656528
+  },
+  {
+    "BaselinePhraseID": 190,
+    "TextString": "Calm down",
+    "CognitiveRegionID": 1265898931
+  },
+  {
+    "BaselinePhraseID": 191,
+    "TextString": "Slow down",
+    "CognitiveRegionID": 693803955
+  },
+  {
+    "BaselinePhraseID": 192,
+    "TextString": "Hurry up",
+    "CognitiveRegionID": -878553321
+  },
+  {
+    "BaselinePhraseID": 193,
+    "TextString": "Keep going",
+    "CognitiveRegionID": -1306805434
+  },
+  {
+    "BaselinePhraseID": 194,
+    "TextString": "Keep trying",
+    "CognitiveRegionID": -233479729
+  },
+  {
+    "BaselinePhraseID": 195,
+    "TextString": "do not move",
+    "CognitiveRegionID": -136038196
+  },
+  {
+    "BaselinePhraseID": 196,
+    "TextString": "do not touch that",
+    "CognitiveRegionID": -1353836345
+  },
+  {
+    "BaselinePhraseID": 197,
+    "TextString": "do not do that",
+    "CognitiveRegionID": -8247616
+  },
+  {
+    "BaselinePhraseID": 198,
+    "TextString": "Stop doing that",
+    "CognitiveRegionID": 478341036
+  },
+  {
+    "BaselinePhraseID": 199,
+    "TextString": "Leave it alone",
+    "CognitiveRegionID": 933674085
+  },
+  {
+    "BaselinePhraseID": 200,
+    "TextString": "Let it go",
+    "CognitiveRegionID": 878199086
+  },
+  {
+    "BaselinePhraseID": 201,
+    "TextString": "Let me try",
+    "CognitiveRegionID": 605725368
+  },
+  {
+    "BaselinePhraseID": 202,
+    "TextString": "Let me see",
+    "CognitiveRegionID": -1182238920
+  },
+  {
+    "BaselinePhraseID": 203,
+    "TextString": "Let me think",
+    "CognitiveRegionID": 446680951
+  },
+  {
+    "BaselinePhraseID": 204,
+    "TextString": "Let me explain",
+    "CognitiveRegionID": 1131957508
+  },
+  {
+    "BaselinePhraseID": 205,
+    "TextString": "Give me a moment",
+    "CognitiveRegionID": -1481099070
+  },
+  {
+    "BaselinePhraseID": 206,
+    "TextString": "Give it a try",
+    "CognitiveRegionID": 856406546
+  },
+  {
+    "BaselinePhraseID": 207,
+    "TextString": "Try again",
+    "CognitiveRegionID": 1915973253
+  },
+  {
+    "BaselinePhraseID": 208,
+    "TextString": "That is enough",
+    "CognitiveRegionID": -616356369
+  },
+  {
+    "BaselinePhraseID": 209,
+    "TextString": "That is too much",
+    "CognitiveRegionID": 426617921
+  },
+  {
+    "BaselinePhraseID": 210,
+    "TextString": "That is not enough",
+    "CognitiveRegionID": -733781978
+  },
+  {
+    "BaselinePhraseID": 211,
+    "TextString": "That is better",
+    "CognitiveRegionID": 1199091707
+  },
+  {
+    "BaselinePhraseID": 212,
+    "TextString": "That is worse",
+    "CognitiveRegionID": -1774481419
+  },
+  {
+    "BaselinePhraseID": 213,
+    "TextString": "That is strange",
+    "CognitiveRegionID": 507072239
+  },
+  {
+    "BaselinePhraseID": 214,
+    "TextString": "That is interesting",
+    "CognitiveRegionID": -1008352008
+  },
+  {
+    "BaselinePhraseID": 215,
+    "TextString": "That is amazing",
+    "CognitiveRegionID": 2093053105
+  },
+  {
+    "BaselinePhraseID": 216,
+    "TextString": "That is terrible",
+    "CognitiveRegionID": -1657845688
+  },
+  {
+    "BaselinePhraseID": 217,
+    "TextString": "That is unfortunate",
+    "CognitiveRegionID": 762800328
+  },
+  {
+    "BaselinePhraseID": 218,
+    "TextString": "That is ridiculous",
+    "CognitiveRegionID": 155028778
+  },
+  {
+    "BaselinePhraseID": 219,
+    "TextString": "That is hilarious",
+    "CognitiveRegionID": 1731207814
+  },
+  {
+    "BaselinePhraseID": 220,
+    "TextString": "That is disappointing",
+    "CognitiveRegionID": -286770364
+  },
+  {
+    "BaselinePhraseID": 221,
+    "TextString": "That is surprising",
+    "CognitiveRegionID": 208713422
+  },
+  {
+    "BaselinePhraseID": 222,
+    "TextString": "That is unexpected",
+    "CognitiveRegionID": 432197947
+  },
+  {
+    "BaselinePhraseID": 223,
+    "TextString": "That is familiar",
+    "CognitiveRegionID": 350893914
+  },
+  {
+    "BaselinePhraseID": 224,
+    "TextString": "That is unusual",
+    "CognitiveRegionID": 55816220
+  },
+  {
+    "BaselinePhraseID": 225,
+    "TextString": "That is normal",
+    "CognitiveRegionID": -136159210
+  },
+  {
+    "BaselinePhraseID": 226,
+    "TextString": "That is obvious",
+    "CognitiveRegionID": -1640708960
+  },
+  {
+    "BaselinePhraseID": 227,
+    "TextString": "That is confusing",
+    "CognitiveRegionID": -1476360575
+  },
+  {
+    "BaselinePhraseID": 228,
+    "TextString": "That is complicated",
+    "CognitiveRegionID": 1168173069
+  },
+  {
+    "BaselinePhraseID": 229,
+    "TextString": "That is simple",
+    "CognitiveRegionID": 355951460
+  },
+  {
+    "BaselinePhraseID": 230,
+    "TextString": "That is important",
+    "CognitiveRegionID": 1986531571
+  },
+  {
+    "BaselinePhraseID": 231,
+    "TextString": "That is irrelevant",
+    "CognitiveRegionID": 303684962
+  },
+  {
+    "BaselinePhraseID": 232,
+    "TextString": "That is unnecessary",
+    "CognitiveRegionID": 529730767
+  },
+  {
+    "BaselinePhraseID": 233,
+    "TextString": "That is acceptable",
+    "CognitiveRegionID": 1371134638
+  },
+  {
+    "BaselinePhraseID": 234,
+    "TextString": "That is unacceptable",
+    "CognitiveRegionID": -103230599
+  },
+  {
+    "BaselinePhraseID": 235,
+    "TextString": "That is unfair",
+    "CognitiveRegionID": -97468782
+  },
+  {
+    "BaselinePhraseID": 236,
+    "TextString": "That is not fair",
+    "CognitiveRegionID": 76116833
+  },
+  {
+    "BaselinePhraseID": 237,
+    "TextString": "That is not right",
+    "CognitiveRegionID": -1908768805
+  },
+  {
+    "BaselinePhraseID": 238,
+    "TextString": "I am happy",
+    "CognitiveRegionID": 2092577527
+  },
+  {
+    "BaselinePhraseID": 239,
+    "TextString": "I am sad",
+    "CognitiveRegionID": -349637437
+  },
+  {
+    "BaselinePhraseID": 240,
+    "TextString": "I am angry",
+    "CognitiveRegionID": 55964970
+  },
+  {
+    "BaselinePhraseID": 241,
+    "TextString": "I am upset",
+    "CognitiveRegionID": 992490615
+  },
+  {
+    "BaselinePhraseID": 242,
+    "TextString": "I am frustrated",
+    "CognitiveRegionID": -937980368
+  },
+  {
+    "BaselinePhraseID": 243,
+    "TextString": "I am confused",
+    "CognitiveRegionID": -1074944878
+  },
+  {
+    "BaselinePhraseID": 244,
+    "TextString": "I am worried",
+    "CognitiveRegionID": -1470787488
+  },
+  {
+    "BaselinePhraseID": 245,
+    "TextString": "I am scared",
+    "CognitiveRegionID": -1320476206
+  },
+  {
+    "BaselinePhraseID": 246,
+    "TextString": "I am excited",
+    "CognitiveRegionID": -157179739
+  },
+  {
+    "BaselinePhraseID": 247,
+    "TextString": "I am surprised",
+    "CognitiveRegionID": 1507644423
+  },
+  {
+    "BaselinePhraseID": 248,
+    "TextString": "I am disappointed",
+    "CognitiveRegionID": 286273392
+  },
+  {
+    "BaselinePhraseID": 249,
+    "TextString": "I am embarrassed",
+    "CognitiveRegionID": 1499768988
+  },
+  {
+    "BaselinePhraseID": 250,
+    "TextString": "I am exhausted",
+    "CognitiveRegionID": 1530765295
+  },
+  {
+    "BaselinePhraseID": 251,
+    "TextString": "I am bored",
+    "CognitiveRegionID": -604117862
+  },
+  {
+    "BaselinePhraseID": 252,
+    "TextString": "I am curious",
+    "CognitiveRegionID": 1228595822
+  },
+  {
+    "BaselinePhraseID": 253,
+    "TextString": "I am interested",
+    "CognitiveRegionID": 2108376631
+  },
+  {
+    "BaselinePhraseID": 254,
+    "TextString": "I am uncomfortable",
+    "CognitiveRegionID": -1073623736
+  },
+  {
+    "BaselinePhraseID": 255,
+    "TextString": "I am relieved",
+    "CognitiveRegionID": 149115220
+  },
+  {
+    "BaselinePhraseID": 256,
+    "TextString": "I am grateful",
+    "CognitiveRegionID": -196389783
+  },
+  {
+    "BaselinePhraseID": 257,
+    "TextString": "I am sorry",
+    "CognitiveRegionID": 1734482175
+  },
+  {
+    "BaselinePhraseID": 258,
+    "TextString": "I am serious",
+    "CognitiveRegionID": -1231842313
+  },
+  {
+    "BaselinePhraseID": 259,
+    "TextString": "I am joking",
+    "CognitiveRegionID": 1133746673
+  },
+  {
+    "BaselinePhraseID": 260,
+    "TextString": "I am ready",
+    "CognitiveRegionID": -1391790142
+  },
+  {
+    "BaselinePhraseID": 261,
+    "TextString": "I am busy",
+    "CognitiveRegionID": -324699160
+  },
+  {
+    "BaselinePhraseID": 262,
+    "TextString": "I am available",
+    "CognitiveRegionID": -1969926161
+  },
+  {
+    "BaselinePhraseID": 263,
+    "TextString": "I am lost",
+    "CognitiveRegionID": -311039842
+  },
+  {
+    "BaselinePhraseID": 264,
+    "TextString": "I am stuck",
+    "CognitiveRegionID": -607915129
+  },
+  {
+    "BaselinePhraseID": 265,
+    "TextString": "I am finished",
+    "CognitiveRegionID": 2041316370
+  },
+  {
+    "BaselinePhraseID": 266,
+    "TextString": "I am done",
+    "CognitiveRegionID": -340163656
+  },
+  {
+    "BaselinePhraseID": 267,
+    "TextString": "I am trying",
+    "CognitiveRegionID": 1671845813
+  },
+  {
+    "BaselinePhraseID": 268,
+    "TextString": "Thank you",
+    "CognitiveRegionID": 86007393
+  },
+  {
+    "BaselinePhraseID": 269,
+    "TextString": "you are welcome",
+    "CognitiveRegionID": 852193703
+  },
+  {
+    "BaselinePhraseID": 270,
+    "TextString": "I am glad",
+    "CognitiveRegionID": 281629175
+  },
+  {
+    "BaselinePhraseID": 271,
+    "TextString": "I am sorry about that",
+    "CognitiveRegionID": -2134633471
+  },
+  {
+    "BaselinePhraseID": 272,
+    "TextString": "I appreciate it",
+    "CognitiveRegionID": -193008714
+  },
+  {
+    "BaselinePhraseID": 273,
+    "TextString": "I respect that",
+    "CognitiveRegionID": -1434194486
+  },
+  {
+    "BaselinePhraseID": 274,
+    "TextString": "I forgive you",
+    "CognitiveRegionID": 814664921
+  },
+  {
+    "BaselinePhraseID": 275,
+    "TextString": "I miss you",
+    "CognitiveRegionID": 1400134594
+  },
+  {
+    "BaselinePhraseID": 276,
+    "TextString": "I trust you",
+    "CognitiveRegionID": -1077027546
+  },
+  {
+    "BaselinePhraseID": 277,
+    "TextString": "I need you",
+    "CognitiveRegionID": -961812203
+  },
+  {
+    "BaselinePhraseID": 278,
+    "TextString": "I support you",
+    "CognitiveRegionID": 1522861018
+  },
+  {
+    "BaselinePhraseID": 279,
+    "TextString": "I understand you",
+    "CognitiveRegionID": -1741155225
+  },
+  {
+    "BaselinePhraseID": 280,
+    "TextString": "I hear you",
+    "CognitiveRegionID": -1880366304
+  },
+  {
+    "BaselinePhraseID": 281,
+    "TextString": "I feel the same",
+    "CognitiveRegionID": 333477283
+  },
+  {
+    "BaselinePhraseID": 282,
+    "TextString": "I feel differently",
+    "CognitiveRegionID": -1696529008
+  },
+  {
+    "BaselinePhraseID": 283,
+    "TextString": "I care about you",
+    "CognitiveRegionID": -1768814783
+  },
+  {
+    "BaselinePhraseID": 284,
+    "TextString": "I do not blame you",
+    "CognitiveRegionID": -79580151
+  },
+  {
+    "BaselinePhraseID": 285,
+    "TextString": "I do not mind",
+    "CognitiveRegionID": -65739138
+  },
+  {
+    "BaselinePhraseID": 286,
+    "TextString": "It does not matter",
+    "CognitiveRegionID": -1873870003
+  },
+  {
+    "BaselinePhraseID": 287,
+    "TextString": "It matters to me",
+    "CognitiveRegionID": 278919955
+  },
+  {
+    "BaselinePhraseID": 288,
+    "TextString": "Are you serious",
+    "CognitiveRegionID": 1400020624
+  },
+  {
+    "BaselinePhraseID": 289,
+    "TextString": "Are you sure",
+    "CognitiveRegionID": -1877447334
+  },
+  {
+    "BaselinePhraseID": 290,
+    "TextString": "Are you okay",
+    "CognitiveRegionID": 11679378
+  },
+  {
+    "BaselinePhraseID": 291,
+    "TextString": "Are you ready",
+    "CognitiveRegionID": 1005503978
+  },
+  {
+    "BaselinePhraseID": 292,
+    "TextString": "Are you listening",
+    "CognitiveRegionID": 1975387531
+  },
+  {
+    "BaselinePhraseID": 293,
+    "TextString": "Are you paying attention",
+    "CognitiveRegionID": -931786443
+  },
+  {
+    "BaselinePhraseID": 294,
+    "TextString": "Are you coming",
+    "CognitiveRegionID": 1441873045
+  },
+  {
+    "BaselinePhraseID": 295,
+    "TextString": "Are you leaving",
+    "CognitiveRegionID": -1670932551
+  },
+  {
+    "BaselinePhraseID": 296,
+    "TextString": "Are you joking",
+    "CognitiveRegionID": -1068600923
+  },
+  {
+    "BaselinePhraseID": 297,
+    "TextString": "Are you kidding me",
+    "CognitiveRegionID": 259578166
+  },
+  {
+    "BaselinePhraseID": 298,
+    "TextString": "Do you understand",
+    "CognitiveRegionID": 1258909827
+  },
+  {
+    "BaselinePhraseID": 299,
+    "TextString": "Do you remember",
+    "CognitiveRegionID": -1939002919
+  },
+  {
+    "BaselinePhraseID": 300,
+    "TextString": "Do you agree",
+    "CognitiveRegionID": 60149959
+  },
+  {
+    "BaselinePhraseID": 301,
+    "TextString": "Do you believe that",
+    "CognitiveRegionID": 278608938
+  },
+  {
+    "BaselinePhraseID": 302,
+    "TextString": "Do you recognize this",
+    "CognitiveRegionID": -217006191
+  },
+  {
+    "BaselinePhraseID": 303,
+    "TextString": "Do you need anything",
+    "CognitiveRegionID": 744197401
+  },
+  {
+    "BaselinePhraseID": 304,
+    "TextString": "Do you have time",
+    "CognitiveRegionID": 591451169
+  },
+  {
+    "BaselinePhraseID": 305,
+    "TextString": "Do you mind",
+    "CognitiveRegionID": 1364387327
+  },
+  {
+    "BaselinePhraseID": 306,
+    "TextString": "Do you really think so",
+    "CognitiveRegionID": -594980014
+  },
+  {
+    "BaselinePhraseID": 307,
+    "TextString": "Do you see what I mean",
+    "CognitiveRegionID": -1276878434
+  },
+  {
+    "BaselinePhraseID": 308,
+    "TextString": "Can you hear me",
+    "CognitiveRegionID": 467717299
+  },
+  {
+    "BaselinePhraseID": 309,
+    "TextString": "Can you see that",
+    "CognitiveRegionID": -1131963868
+  },
+  {
+    "BaselinePhraseID": 310,
+    "TextString": "Can you help me",
+    "CognitiveRegionID": -2002158801
+  },
+  {
+    "BaselinePhraseID": 311,
+    "TextString": "Can you do that",
+    "CognitiveRegionID": -952440918
+  },
+  {
+    "BaselinePhraseID": 312,
+    "TextString": "Can you wait",
+    "CognitiveRegionID": 751501478
+  },
+  {
+    "BaselinePhraseID": 313,
+    "TextString": "Can you imagine",
+    "CognitiveRegionID": 29260585
+  },
+  {
+    "BaselinePhraseID": 314,
+    "TextString": "Can you believe it",
+    "CognitiveRegionID": 194367351
+  },
+  {
+    "BaselinePhraseID": 315,
+    "TextString": "Can we talk",
+    "CognitiveRegionID": 226930147
+  },
+  {
+    "BaselinePhraseID": 316,
+    "TextString": "Can we stop",
+    "CognitiveRegionID": 1668721005
+  },
+  {
+    "BaselinePhraseID": 317,
+    "TextString": "Can we begin",
+    "CognitiveRegionID": 781969215
+  },
+  {
+    "BaselinePhraseID": 318,
+    "TextString": "I do not know",
+    "CognitiveRegionID": 956858977
+  },
+  {
+    "BaselinePhraseID": 319,
+    "TextString": "I do not remember",
+    "CognitiveRegionID": -1429743846
+  },
+  {
+    "BaselinePhraseID": 320,
+    "TextString": "I do not believe it",
+    "CognitiveRegionID": -688718324
+  },
+  {
+    "BaselinePhraseID": 321,
+    "TextString": "I do not agree",
+    "CognitiveRegionID": -1179614089
+  },
+  {
+    "BaselinePhraseID": 322,
+    "TextString": "I do not think so",
+    "CognitiveRegionID": -1481600423
+  },
+  {
+    "BaselinePhraseID": 323,
+    "TextString": "I do not see it",
+    "CognitiveRegionID": 1024174464
+  },
+  {
+    "BaselinePhraseID": 324,
+    "TextString": "I do not feel well",
+    "CognitiveRegionID": 725892973
+  },
+  {
+    "BaselinePhraseID": 325,
+    "TextString": "I do not feel like it",
+    "CognitiveRegionID": -1094694876
+  },
+  {
+    "BaselinePhraseID": 326,
+    "TextString": "I do not want that",
+    "CognitiveRegionID": -448867429
+  },
+  {
+    "BaselinePhraseID": 327,
+    "TextString": "I do not need it",
+    "CognitiveRegionID": -565803316
+  },
+  {
+    "BaselinePhraseID": 328,
+    "TextString": "I do not have time",
+    "CognitiveRegionID": -754720195
+  },
+  {
+    "BaselinePhraseID": 329,
+    "TextString": "I do not have anything",
+    "CognitiveRegionID": -1105801299
+  },
+  {
+    "BaselinePhraseID": 330,
+    "TextString": "I do not mind waiting",
+    "CognitiveRegionID": 1592360782
+  },
+  {
+    "BaselinePhraseID": 331,
+    "TextString": "I do not see why",
+    "CognitiveRegionID": -1678957143
+  },
+  {
+    "BaselinePhraseID": 332,
+    "TextString": "I do not know what to say",
+    "CognitiveRegionID": -925114792
+  },
+  {
+    "BaselinePhraseID": 333,
+    "TextString": "I do not know what happened",
+    "CognitiveRegionID": 1034475018
+  },
+  {
+    "BaselinePhraseID": 334,
+    "TextString": "I do not know what you mean",
+    "CognitiveRegionID": 970219778
+  },
+  {
+    "BaselinePhraseID": 335,
+    "TextString": "I do not know how",
+    "CognitiveRegionID": 1858331391
+  },
+  {
+    "BaselinePhraseID": 336,
+    "TextString": "I do not know why",
+    "CognitiveRegionID": -1161421217
+  },
+  {
+    "BaselinePhraseID": 337,
+    "TextString": "I do not know anymore",
+    "CognitiveRegionID": 1075088122
+  },
+  {
+    "BaselinePhraseID": 338,
+    "TextString": "That is what I thought",
+    "CognitiveRegionID": 1392196621
+  },
+  {
+    "BaselinePhraseID": 339,
+    "TextString": "That is what I meant",
+    "CognitiveRegionID": -711942056
+  },
+  {
+    "BaselinePhraseID": 340,
+    "TextString": "That is what I said",
+    "CognitiveRegionID": 152881835
+  },
+  {
+    "BaselinePhraseID": 341,
+    "TextString": "That is what I heard",
+    "CognitiveRegionID": 1755345269
+  },
+  {
+    "BaselinePhraseID": 342,
+    "TextString": "That is what I remember",
+    "CognitiveRegionID": 2128917924
+  },
+  {
+    "BaselinePhraseID": 343,
+    "TextString": "That is not what I meant",
+    "CognitiveRegionID": 235713037
+  },
+  {
+    "BaselinePhraseID": 344,
+    "TextString": "That is not what I said",
+    "CognitiveRegionID": -1726721753
+  },
+  {
+    "BaselinePhraseID": 345,
+    "TextString": "That is not what happened",
+    "CognitiveRegionID": 417054664
+  },
+  {
+    "BaselinePhraseID": 346,
+    "TextString": "That is not what I expected",
+    "CognitiveRegionID": 831853456
+  },
+  {
+    "BaselinePhraseID": 347,
+    "TextString": "That is not how it works",
+    "CognitiveRegionID": -898615968
+  },
+  {
+    "BaselinePhraseID": 348,
+    "TextString": "Something is wrong",
+    "CognitiveRegionID": 1014085873
+  },
+  {
+    "BaselinePhraseID": 349,
+    "TextString": "Something has changed",
+    "CognitiveRegionID": 985501454
+  },
+  {
+    "BaselinePhraseID": 350,
+    "TextString": "Something does not add up",
+    "CognitiveRegionID": 373935966
+  },
+  {
+    "BaselinePhraseID": 351,
+    "TextString": "Nothing makes sense",
+    "CognitiveRegionID": -760489301
+  },
+  {
+    "BaselinePhraseID": 352,
+    "TextString": "Nothing has changed",
+    "CognitiveRegionID": 998276021
+  },
+  {
+    "BaselinePhraseID": 353,
+    "TextString": "Everything is fine",
+    "CognitiveRegionID": 645764241
+  },
+  {
+    "BaselinePhraseID": 354,
+    "TextString": "Everything is different",
+    "CognitiveRegionID": 1558805982
+  },
+  {
+    "BaselinePhraseID": 355,
+    "TextString": "Everything is okay",
+    "CognitiveRegionID": -1451878986
+  },
+  {
+    "BaselinePhraseID": 356,
+    "TextString": "It happens",
+    "CognitiveRegionID": 944659697
+  },
+  {
+    "BaselinePhraseID": 357,
+    "TextString": "It happens sometimes",
+    "CognitiveRegionID": -1988253712
+  },
+  {
+    "BaselinePhraseID": 358,
+    "TextString": "It could happen",
+    "CognitiveRegionID": -276047360
+  },
+  {
+    "BaselinePhraseID": 359,
+    "TextString": "It will not happen",
+    "CognitiveRegionID": 1569839077
+  },
+  {
+    "BaselinePhraseID": 360,
+    "TextString": "It does not work",
+    "CognitiveRegionID": -2029901246
+  },
+  {
+    "BaselinePhraseID": 361,
+    "TextString": "It worked",
+    "CognitiveRegionID": -803220111
+  },
+  {
+    "BaselinePhraseID": 362,
+    "TextString": "It worked before",
+    "CognitiveRegionID": -1980991714
+  },
+  {
+    "BaselinePhraseID": 363,
+    "TextString": "It might work",
+    "CognitiveRegionID": -725715649
+  },
+  {
+    "BaselinePhraseID": 364,
+    "TextString": "It should work",
+    "CognitiveRegionID": 1488048709
+  },
+  {
+    "BaselinePhraseID": 365,
+    "TextString": "It Is not working",
+    "CognitiveRegionID": 254546329
+  },
+  {
+    "BaselinePhraseID": 366,
+    "TextString": "It Is not over",
+    "CognitiveRegionID": 842215709
+  },
+  {
+    "BaselinePhraseID": 367,
+    "TextString": "It is not finished",
+    "CognitiveRegionID": -682818966
+  },
+  {
+    "BaselinePhraseID": 368,
+    "TextString": "It is too late",
+    "CognitiveRegionID": -1110473319
+  },
+  {
+    "BaselinePhraseID": 369,
+    "TextString": "It is too early",
+    "CognitiveRegionID": 783730059
+  },
+  {
+    "BaselinePhraseID": 370,
+    "TextString": "It is about time",
+    "CognitiveRegionID": -1602095215
+  },
+  {
+    "BaselinePhraseID": 371,
+    "TextString": "It is up to you",
+    "CognitiveRegionID": -498811486
+  },
+  {
+    "BaselinePhraseID": 372,
+    "TextString": "It is my turn",
+    "CognitiveRegionID": 1333519994
+  },
+  {
+    "BaselinePhraseID": 373,
+    "TextString": "It is your turn",
+    "CognitiveRegionID": 321942171
+  },
+  {
+    "BaselinePhraseID": 374,
+    "TextString": "It is not my fault",
+    "CognitiveRegionID": -916914048
+  },
+  {
+    "BaselinePhraseID": 375,
+    "TextString": "It is not your fault",
+    "CognitiveRegionID": -1730258635
+  }
+]

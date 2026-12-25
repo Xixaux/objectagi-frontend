@@ -58,6 +58,13 @@ const navigationConfig: ObjectAGINavItemType[] = [
     translate: 'Administration', 
     children: [
       {
+        id: 'apps.ehumans',
+        title: 'My eHumans',
+        type: 'item',
+        icon: 'heroicons-outline:users',
+        url: '/apps/contacts',
+      },
+      {
         ...SettingsAppNavigation,
         type: 'item',
       },
