@@ -32,9 +32,14 @@ const baseQuery: BaseQueryFn<string | FetchArgs, unknown, FetchBaseQueryError, o
 
     const guestId = getOrCreateGuestId();
 
+    const apiBaseUrl =
+        process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, '') ||
+        'https://api.objectagi.com';
+
     const result = await fetchBaseQuery({
-        baseUrl: 'http://localhost:5275',
+        baseUrl: apiBaseUrl,
         prepareHeaders: (headers) => {
+
             if (globalHeaders) {
                 Object.entries(globalHeaders).forEach(([key, value]) => {
                     if (value) headers.set(key, value);

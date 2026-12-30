@@ -1,8 +1,6 @@
 // @auth/authJs.ts (FINAL FIX: Implementing logic gate for Credentials vs Social)
-import NextAuth, { NextAuthOptions } from 'next-auth';
+import NextAuth, { type NextAuthConfig } from 'next-auth';
 import CredentialsProvider from 'next-auth/providers/credentials';
-import GoogleProvider from 'next-auth/providers/google';
-import FacebookProvider from 'next-auth/providers/facebook';
 import { User } from '@auth/user';
 import { authGetDbUserByEmail, authCreateDbUser } from './authApi';
 import { FetchApiError } from '@/utils/apiFetch';
@@ -71,17 +69,9 @@ const providers = [
       };
     },
   }),
-  GoogleProvider({
-    clientId: process.env.GOOGLE_CLIENT_ID || '',
-    clientSecret: process.env.GOOGLE_CLIENT_SECRET || '',
-  }),
-  FacebookProvider({
-    clientId: process.env.FACEBOOK_CLIENT_ID || '',
-    clientSecret: process.env.FACEBOOK_CLIENT_SECRET || '',
-  }),
 ];
 
-const config: NextAuthOptions = {
+const config = {
   theme: { logo: '/assets/images/logo/logo.svg' },
   pages: { signIn: '/sign-in' },
   providers,
@@ -193,7 +183,7 @@ const config: NextAuthOptions = {
   },
   session: { strategy: 'jwt', maxAge: 30 * 24 * 60 * 60 },
   debug: true,
-};
+} satisfies NextAuthConfig;
 
 export const { handlers, auth, signIn, signOut } = NextAuth(config);
 
